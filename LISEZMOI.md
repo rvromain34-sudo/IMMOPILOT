@@ -1,4 +1,4 @@
-# ImmoPilot 1.8.5 : version installable (PWA)
+# ImmoPilot 1.9.0 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -51,6 +51,14 @@ Chaque appareil a ses propres données. Pour passer de l'iPhone au Mac, faites d
 ## 5. Mettre à jour
 
 Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au début de `sw.js`, par exemple `immopilot-1.4.1`. L'application installée récupère la nouvelle version à sa prochaine ouverture avec une connexion. Les clés de stockage `immopilot:v1` et `immopilot-docs` ne changent pas, donc vos données sont conservées.
+
+## Nouveautés de la 1.9.0 (app épurée)
+
+- Accueil : une recherche unique (bien, locataire, document), les 3 chiffres du mois, seulement les alertes urgentes ; les chiffres de l’année sont repliés.
+- Plus : menu rangé en 3 groupes (Gérer, Déclarer, Réglages) et « Modules affichés » pour cacher Crédits, Travaux, Candidatures, Prévisionnel, Historique, LMNP ou SCI. Rien n’est effacé.
+- Nouveau bien en 30 secondes : nom, type, adresse et gestion ; « Tout compléter maintenant » ouvre le reste.
+- Fiche du bien : « Gestion du bien » juste après l’identité ; le syndic est masqué pour une maison ou un terrain en monopropriété ; les coordonnées du bailleur sont masquées quand une agence gère.
+- Fiscalité : les justificatifs de la 2044 se cochent en pastilles (À réunir, Réuni, Sans objet).
 
 ## Nouveautés de la 1.8.5
 

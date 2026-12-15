@@ -1,0 +1,149 @@
+# ImmoPilot 1.7.0 : version installable (PWA)
+
+ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
+
+## Contenu du dossier
+
+| Fichier | Rôle |
+| --- | --- |
+| `index.html` | L'application complète (le même fichier que l'artefact) |
+| `manifest.webmanifest` | Nom, couleurs et icônes pour l'installation |
+| `sw.js` | Fonctionnement hors connexion et mises à jour |
+| `icons/` | Icônes de l'écran d'accueil |
+| `vendor/pdfjs/` | pdf.js 3.11.174 (lecture des PDF sur l'appareil, licence Apache 2.0) |
+| `vendor/fonts/` | Police Inter (licence SIL Open Font License) |
+| `vendor/tesseract/` | Tesseract.js 5.1.1 et le modèle français (lecture des scans sur l'appareil, licence Apache 2.0) |
+| `.nojekyll` | Indique à GitHub Pages de servir les fichiers tels quels |
+
+## 1. Mettre en ligne sur GitHub Pages
+
+1. Sur github.com, créez un dépôt, par exemple `immopilot`. Il peut être public : il ne contient que le code, jamais vos données.
+2. Choisissez « Add file » puis « Upload files ». Déposez tout le contenu du dossier, y compris `icons`, `vendor` et `.nojekyll`. Validez avec « Commit changes ».
+3. Ouvrez « Settings », puis « Pages ». Choisissez « Deploy from a branch », la branche `main` et le dossier `/ (root)`, puis enregistrez.
+4. Après une à deux minutes, l'adresse s'affiche : `https://<votre-identifiant>.github.io/immopilot/`.
+
+Un dépôt privé ne peut publier une page qu'avec un abonnement GitHub payant.
+
+## 2. Installer l'application
+
+- **iPhone et iPad** : ouvrez l'adresse dans Safari, touchez « Partager », puis « Sur l'écran d'accueil ».
+- **Mac** : ouvrez l'adresse dans Safari (macOS Sonoma ou plus récent), puis choisissez « Fichier » et « Ajouter au Dock ».
+
+Utilisez toujours l'application installée. Sur iPhone et iPad, Safari peut effacer les données d'un site non installé qui n'a pas été ouvert depuis 7 jours, mais pas celles d'une application installée.
+
+## 3. Reprendre vos données de l'artefact
+
+L'application installée ne voit pas les données de l'artefact : chaque adresse a son propre stockage.
+
+1. Dans l'artefact, allez dans « Plus », puis « Sauvegarde », puis « Exporter mes données ».
+2. Dans l'application installée, allez dans « Plus », puis « Sauvegarde », puis « Restaurer une sauvegarde », et choisissez ce fichier.
+
+Chaque appareil a ses propres données. Pour passer de l'iPhone au Mac, faites de même avec une sauvegarde.
+
+## 4. Sauvegarder
+
+- La sauvegarde complète (données et documents) est le seul moyen de protéger vos données en cas de perte de l'appareil.
+- Sur l'appareil, les données et les documents peuvent être chiffrés : Sauvegarde, puis Verrouillage, puis « Chiffrer les données sur cet appareil ». Le mot de passe est alors demandé à chaque ouverture (Face ID ne peut pas déchiffrer). Un nouveau code de secours est donné : notez-le hors de l'appareil.
+- Mettez un mot de passe pour chiffrer le fichier. Notez le code de secours hors de l'appareil : sans mot de passe ni code, la sauvegarde est irrécupérable.
+- Sur iPhone et iPad, l'export ouvre le menu de partage : choisissez « Enregistrer dans Fichiers ». Sur Mac, le fichier arrive dans Téléchargements.
+- L'application vous le rappelle si vous n'avez pas sauvegardé depuis 14 jours.
+
+## 5. Mettre à jour
+
+Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au début de `sw.js`, par exemple `immopilot-1.4.1`. L'application installée récupère la nouvelle version à sa prochaine ouverture avec une connexion. Les clés de stockage `immopilot:v1` et `immopilot-docs` ne changent pas, donc vos données sont conservées.
+
+## Nouveautés de la 1.7.0
+
+- Nouveau thème « Clarté », dans l'esprit des applications Apple : fond gris clair, listes groupées blanches, grands titres, bleu pour les actions, police Inter incluse (fonctionne hors connexion). Mode sombre automatique, selon le réglage de l'appareil.
+- Accueil : « Bonjour » avec vos initiales, carte des loyers du mois avec barre de progression, tuiles cash-flow et alertes, bloc « Cette année ».
+- iPad et Mac (700 px et plus) : barre latérale à gauche (Accueil, Biens, Alertes, Documents, Fiscalité, Plus, bouton Ajouter), accueil sur deux colonnes. À partir de 1000 px : trois colonnes, et la liste des biens à gauche avec la fiche du bien à droite.
+- Installation : sur iPad, Safari, Partager, « Sur l'écran d'accueil » ; sur Mac, Safari, Fichier, « Ajouter au Dock ».
+
+## Nouveautés de la 1.6.2
+
+- iPhone : champs de saisie tous à la même largeur (dates et menus compris), page sans débordement horizontal, marges adaptées aux bords arrondis de l'écran.
+- Fiche du bien : équipements, locaux privatifs et parties communes se choisissent dans une liste à cocher (avec « Autre » à préciser) ; accès internet, durée du bail et durée de la caution sont des menus déroulants. Les valeurs déjà saisies sont conservées.
+
+## Nouveautés de la 1.6.1
+
+- Nouvelle icône (immeuble validé) pour l'écran d'accueil, l'onglet du navigateur et Android (version adaptative).
+
+## Nouveautés de la 1.6.0
+
+- Papiers de location : bouton « Papiers » sur chaque bail (Location). En gestion directe : bail vide ou meublé en PDF d'après le contrat type modifié par le décret n° 2026-596 (baux signés depuis le 1er octobre 2026), avec la liste des annexes et l'inventaire du mobilier en meublé ; acte de caution ; attestation de loyer ; congé du bailleur (vente, reprise, motif légitime) avec le délai calculé ; réponse au congé du locataire (préavis de 1 ou 3 mois) ; convocation à l'état des lieux de sortie ; restitution du dépôt de garantie avec retenues, retenue provisoire de copropriété et majoration de retard. Avec une agence : contrôle du bail reçu et congé seulement.
+- À joindre soi-même : la notice d'information officielle du bail (arrêté du 9 octobre 2026), et pour un congé pour vente ou reprise la notice de l'arrêté du 13 décembre 2017 et l'article 15, II, alinéas 1 à 5, imprimés depuis Légifrance. L'application le rappelle à chaque fois.
+- Contrôle du bail : liste des mentions obligatoires et des annexes à cocher.
+- Candidatures (Plus) : pièces autorisées pour le candidat et sa caution (décret n° 2015-1437), pièces interdites, Visale, taux d'effort indicatif.
+- Photos : sur la fiche du bien et sur chaque fiche de travaux (bouton « Photos »).
+- SCI (2072) (Plus) : annexe A1 par SCI à l'IR et répartition entre associés (annexe A2), export PDF.
+- Meublé (LMNP) (Plus) : micro-BIC par type (cases 5NI, 5NG, 5NH de la 2042-C-PRO), alerte de passage au statut professionnel, comparaison indicative avec le réel.
+
+## Nouveautés de la 1.5.0
+
+- Chiffrement sur l'appareil (AES-GCM 256) des données et des documents. La clé est protégée par votre mot de passe et par le code de secours. Changer le mot de passe ou le code ne déchiffre rien. Le code de secours déchiffre les données puis retire le verrou.
+- Lecture des scans et des photos sur l'appareil (OCR en français, Tesseract inclus dans `vendor/tesseract`). Bouton « Lire le texte sur l'appareil (OCR) » sous un scan ou une photo déposé. Rien n'est envoyé. Le premier usage met environ 8 Mo en cache. Vérifiez toujours les montants : l'OCR peut confondre des chiffres. Dans l'artefact, ce bouton indique que la lecture n'est disponible que dans l'application installée.
+
+## Nouveautés de la 1.4.0
+
+- États des lieux d'entrée et de sortie (gestion directe) : Location, puis le bail, puis « États des lieux ». L'écran reprend le contenu du décret n° 2016-382 : compteurs, clés, et pour chaque pièce l'état des sols, murs, plafonds et équipements, avec des photos. La sortie reprend les pièces de l'entrée. L'export PDF et la comparaison entrée-sortie signalent les dégradations, en rappelant la vétusté. La date de sortie alimente le délai de restitution du dépôt de garantie.
+- Récapitulatif 2044 : cases 4BA, 4BB, 4BC et 4BD de la 2042, ligne 400 (paiement des travaux) et ligne 410 (intérêts par prêteur).
+
+## Nouveautés de la 1.3.0
+
+- Quittance, avis d'échéance et toutes les lettres (révision, relance, mise en demeure, régularisation) sont en vrai PDF, et rangés automatiquement dans Documents. En gestion directe seulement : le bouton « Avis » se trouve à côté de « Encaisser ».
+- Alertes ajoutées : attestation d'assurance du locataire (chaque année, en gestion directe), assurance propriétaire non occupant (obligatoire en copropriété), garantie loyers impayés, entretien de la chaudière, encadrement des loyers (loyer de référence majoré, complément de loyer interdit en F et G).
+- Rentabilité brute, nette et cash-flow après crédit sur la fiche du bien.
+- Plus, puis Prévisionnel : trésorerie sur 12 mois.
+- Sauvegarde, puis « Exporter en tableur (CSV) » : toutes les écritures, lisibles dans Excel ou Numbers.
+- Crédits : les intérêts de l'attestation de la banque priment en ligne 250, et le remboursement anticipé est pris en compte (durée ou mensualité réduite).
+- Indivision : la quote-part de propriété du bien s'applique à toute la 2044.
+
+## Nouveautés de la 1.2.0
+
+Chaque bien est en **gestion directe** ou **déléguée à une agence**. Avec une agence, ImmoPilot contrôle ses comptes rendus au lieu de faire le travail à sa place.
+
+- Centre d'alertes (Accueil et Plus, puis Alertes), classé par urgence.
+- Révision IRL : indices INSEE inclus jusqu'au 3e trimestre 2026, avec un ajout manuel des suivants. Le loyer est gelé pour un logement F ou G, la révision est prescrite au bout d'un an, et une lettre est exportée. Avec une agence, l'app vérifie seulement le nouveau loyer.
+- Impayés : lettre de relance, puis mise en demeure. Avec une agence, alerte si un mois manque dans les comptes rendus.
+- Régularisation annuelle des charges récupérables, avec un décompte exporté. Avec une agence, simple rappel à cocher.
+- Dépôt de garantie : délai de 1 ou 2 mois, pénalité de 10 % par mois commencé. La retenue est reportée en ligne 213.
+- Échéances du bail : 3 ans (6 ans pour une société), 1 an en meublé. Date limite du congé et préavis en zone tendue.
+- Diagnostics (DPE, électricité, gaz, plomb) avec leur validité, et la classe DPE : interdiction de louer en G depuis 2025, en F en 2028, en E en 2034.
+- Comparateur micro-foncier ou réel dans Fiscalité.
+
+## Nouveautés de la 1.1.0
+
+- Fonctionne hors connexion, avec pdf.js inclus. La lecture des PDF ne dépend plus d'un site externe.
+- L'export marche en dehors de l'artefact : sauvegarde, export d'un document, quittance.
+- Les règles fiscales ont été vérifiées le 14 décembre 2026 (notice 2044 des revenus 2025, BOFiP, loi de finances 2026). Les frais de gestion de la taxe foncière, y compris ceux liés à la TEOM, sont déductibles en ligne 227, et le message de l'application a été corrigé. Le fonds de travaux ALUR est exclu de la ligne 229, avec un message plus précis.
+
+- Le dossier 2044 propose un choix de l'année, sans année écrite en dur. Un avertissement s'affiche quand la notice vérifiée est plus ancienne que l'année choisie.
+- Un récapitulatif 2044 s'exporte en fichier HTML, à ouvrir puis imprimer ou enregistrer en PDF. Il présente une colonne par bien, une colonne de total, les lignes 215 et 240, et le résultat. Il indique aussi le déficit imputable (plafond de 10 700 €) et la part reportable (intérêts).
+- Déficits fonciers : les intérêts sont imputés d'abord sur les loyers. Le plafond de 10 700 € est porté jusqu'à 21 400 € par les travaux de rénovation énergétique payés en 2026 ou 2027 (nouvelle case dans Travaux, ligne 224 bis). Les déficits sont suivis sur 10 ans : vous saisissez ceux d'avant 2026, et l'application les impute, les plus anciens d'abord. Elle rappelle aussi l'engagement de louer nu 3 ans.
+- Les travaux qualifiés « Non déductible » ou « Immobilisation éventuelle » ne sont plus comptés en ligne 224.
+
+## Limites connues
+
+- L'analyse par Claude ne fonctionne que dans l'artefact. L'application installée lit les documents uniquement sur l'appareil.
+- L'OCR lit les 10 premières pages d'un scan. Une photo floue ou penchée donne un texte incomplet.
+- Il n'y a pas de synchronisation entre appareils, ni de notifications.
+- Face ID (WebAuthn) devrait fonctionner dans l'application installée, mais n'a pas encore été testé.
+- Les calculs fiscaux sont indicatifs. La notice 2044 des revenus 2026 paraîtra au printemps 2027 et devra être relue.
+
+## Tests effectués (14 décembre 2026, Chrome, écran de 390 px)
+
+- 1.6.0 : bail vide (3 pages, clause résolutoire, solidarité, annexes) et meublé (inventaire), caution avec montant en lettres, congé pour vente, réponse au congé avec date de fin reportée sur le bail, convocation, restitution (470 € rendus sur 900 €, retenue de 430 € enregistrée), attestation qui signale les mois sans encaissement, contrôle du bail, mode agence, candidat, photos, 2072 et LMNP. Tous les tests précédents repassent.
+- 1.5.0 : chiffrement activé, données et documents illisibles dans le stockage, déverrouillage par mot de passe, changement de mot de passe, récupération par code de secours, désactivation ; OCR d'une photo et d'un PDF scanné de facture (date et total 1 250,00 € retrouvés), hors connexion, sans requête externe.
+- 1.4.0 : état des lieux d'entrée avec photo, sortie dégradée, PDF de comparaison relu, date de sortie reportée sur le bail ; cases 2042 et lignes 400 et 410 dans le récapitulatif.
+- 1.3.0 : PDF relu par pdf.js (accents, €, guillemets), quittance rangée dans Documents, alertes P2, rentabilité (5,93 % brute sur un cas chiffré), prévisionnel, CSV, remboursement anticipé, intérêts de l'attestation et quote-part de 50 % en 2044.
+- 1.2.0 : alertes en gestion directe et par agence, révision IRL (705,52 € pour 700 € avec 144,64 puis 145,78), relance, décompte de charges, ajout d'un indice IRL, gel en classe F, comparateur. Les tests de la 1.1.0 repassent tous.
+
+- Installation du service worker, puis relance hors connexion : l'application et ses documents s'ouvrent.
+- Lecture d'un avis de taxe foncière avec le pdf.js inclus, sans aucune requête vers un site externe.
+- Sauvegarde sans mot de passe : fichier téléchargé, avec les données et les documents.
+- Sauvegarde chiffrée : aucun texte lisible en clair dans le fichier, puis restauration avec le mot de passe.
+- Déficits : trois cas vérifiés à la main (déficit simple, plafond majoré avec report, imputation des déficits antérieurs avec expiration au bout de 10 ans).
+- Dossier 2044 avec deux biens : totaux, déficit (part imputable et part reportable) et export du récapitulatif vérifiés à la main.
+- Même fichier en mode artefact : pdf.js est chargé depuis cdnjs ; détection d'un scan et aperçu des documents.
+
+Non testé : Safari réel sur iPhone, iPad et Mac, installation sur l'écran d'accueil, menu de partage iOS, Face ID.

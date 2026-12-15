@@ -1,4 +1,4 @@
-# ImmoPilot 1.8.4 : version installable (PWA)
+# ImmoPilot 1.8.5 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -51,6 +51,12 @@ Chaque appareil a ses propres données. Pour passer de l'iPhone au Mac, faites d
 ## 5. Mettre à jour
 
 Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au début de `sw.js`, par exemple `immopilot-1.4.1`. L'application installée récupère la nouvelle version à sa prochaine ouverture avec une connexion. Les clés de stockage `immopilot:v1` et `immopilot-docs` ne changent pas, donc vos données sont conservées.
+
+## Nouveautés de la 1.8.5
+
+- Plus de listes déroulantes dans les formulaires : les choix se font d’un toucher (boutons côte à côte pour 2 à 4 choix courts, pastilles pour les listes courtes, liste à cocher pour les libellés longs).
+- Fiche d’un bien : rubrique « Gestion du bien » avec le choix Moi-même ou Une agence. Passer à « Moi-même » propose de clore le mandat de l’agence à la date du jour.
+- Fiscalité : choix de votre régime de l’année, Réel (2044) ou Micro-foncier, avec la marche à suivre. Le micro-foncier est grisé au-delà de 15 000 € de loyers bruts.
 
 ## Nouveautés de la 1.8.4
 

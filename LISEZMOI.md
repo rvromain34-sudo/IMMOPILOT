@@ -55,6 +55,7 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 ## Nouveautés de la 1.8.4
 
 - Fiche d’un bien : les rubriques (fiche, baux, loyers, crédits, dépenses, travaux, documents) sont repliées, avec leur nombre d’éléments. On touche le titre pour l’ouvrir ; elle reste ouverte tant qu’on ne la referme pas.
+- Même principe dans toute l’app (Location, Fiscalité par bien, Historique, Candidatures…) dès qu’un écran a plusieurs rubriques. Restent ouverts : l’accueil, les alertes, les menus et les totaux clés (résultat fiscal du foyer).
 
 ## Nouveautés de la 1.8.3
 

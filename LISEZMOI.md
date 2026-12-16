@@ -60,6 +60,11 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Liste des biens en cartes résumé : nom, ville, gestion, locataire, loyer charges comprises et nombre d'alertes.
 - Points « Vérifiez » : réponse directe sur place (ex. Nue / Meublée, « C’est bon », « Ne pas enregistrer ») ; un simple point à vérifier ne décoche plus l'élément.
 - Accueil : la section « Urgent » est retirée, la carte « Alertes » suffit et s'ouvre d'un toucher.
+- Document déjà enregistré : l'app l'indique (« Déjà à jour ») et passe seule au suivant ; on peut aussi valider sans rien cocher. Le bilan distingue « À jour » de « Passé ».
+- Bail créé sur un mois partiel : le loyer et les charges sont corrigés dès qu'un compte rendu montre un mois complet.
+- Boutons secondaires en pastilles façon iOS ; bilan de lecture avec « OK » en haut à droite.
+- Listes (loyers, dépenses, travaux, baux…) triées du plus récent au plus ancien ; loyers affichés par mois en toutes lettres.
+- Lignes allégées : on touche la ligne pour la modifier, on la glisse vers la gauche pour faire apparaître « Supprimer ».
 
 ## Nouveautés de la 1.9.5
 

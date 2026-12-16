@@ -1,4 +1,4 @@
-# ImmoPilot 2.1 : version installable (PWA)
+# ImmoPilot 2.2 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -51,6 +51,13 @@ Chaque appareil a ses propres données. Pour passer de l'iPhone au Mac, faites d
 ## 5. Mettre à jour
 
 Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au début de `sw.js`, par exemple `immopilot-1.4.1`. L'application installée récupère la nouvelle version à sa prochaine ouverture avec une connexion. Les clés de stockage `immopilot:v1` et `immopilot-docs` ne changent pas, donc vos données sont conservées.
+
+## Nouveautés de la 2.2 : présentation façon Réglages iCloud
+
+- Accueil en grandes cartes : loyers du mois avec jauge, « À faire pour vous », tuiles Biens, Échéances, Fiscalité et Documents, pastilles d'état (sauvegarde, comptes de l'agence, DPE). En gestion directe, les loyers du mois restent pointables depuis l'Accueil.
+- Fiche du bien : carte résumé puis une tuile par rubrique (bail, loyers, dépenses, travaux, diagnostics, documents, crédit, fiche) avec son total ou son état ; une tuile ouvre sa rubrique seule.
+- Bouton retour rond en haut à gauche ; au défilement, une barre affiche le titre centré et le bouton retour.
+- Mise en page adaptée à l'iPhone, à l'iPad et au Mac (2 à 4 tuiles par ligne selon la largeur).
 
 ## Nouveautés de la 2.1 : dates limites de paiement
 

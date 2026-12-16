@@ -1,4 +1,4 @@
-# ImmoPilot 2.4.1 : version installable (PWA)
+# ImmoPilot 2.4.2 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -51,6 +51,10 @@ Chaque appareil a ses propres données. Pour passer de l'iPhone au Mac, faites d
 ## 5. Mettre à jour
 
 Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au début de `sw.js`, par exemple `immopilot-1.4.1`. L'application installée récupère la nouvelle version à sa prochaine ouverture avec une connexion. Les clés de stockage `immopilot:v1` et `immopilot-docs` ne changent pas, donc vos données sont conservées.
+
+## Correctif 2.4.2
+
+- Accueil sur iPhone étroit : la carte Loyers n’est plus chevauchée par le chevron (le mois passe en sous-titre), la recherche affiche « Rechercher », les titres des tuiles ne sont plus coupés (une colonne sur les très petits écrans).
 
 ## Correctif 2.4.1
 

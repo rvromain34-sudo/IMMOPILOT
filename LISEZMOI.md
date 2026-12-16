@@ -1,4 +1,4 @@
-# ImmoPilot 1.9.8 : version installable (PWA)
+# ImmoPilot 1.9.9 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -51,6 +51,14 @@ Chaque appareil a ses propres données. Pour passer de l'iPhone au Mac, faites d
 ## 5. Mettre à jour
 
 Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au début de `sw.js`, par exemple `immopilot-1.4.1`. L'application installée récupère la nouvelle version à sa prochaine ouverture avec une connexion. Les clés de stockage `immopilot:v1` et `immopilot-docs` ne changent pas, donc vos données sont conservées.
+
+## Nouveautés de la 1.9.9 : aides guidées
+
+- Déclaration 2044 : un « ? » sur chaque ligne explique en clair ce qu'elle contient et quel papier chercher (notice 2044 et brochure IR 2026, CGI art. 28 à 32).
+- « Micro-foncier ou réel ? » en 3 questions (tranche d'imposition, autres loyers du foyer, travaux à venir) : impôt estimé dans chaque cas (prélèvements sociaux de 17,2 % sur les revenus fonciers) et conseil, puis choix du régime en un toucher.
+- « Récupérable sur le locataire ? » sous chaque dépense, avec l'explication (décret 87-713 du 26 août 1987).
+- « Et maintenant ? » après chaque document lu : la prochaine étape concrète.
+- Lexique : les mots compliqués (provision, quote-part, tantièmes, régularisation, déficit, TEOM, IRL…) sont soulignés en pointillés ; un toucher les explique.
 
 ## Nouveautés de la 1.9.8
 

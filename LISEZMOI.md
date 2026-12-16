@@ -1,4 +1,4 @@
-# ImmoPilot 1.9.9 : version installable (PWA)
+# ImmoPilot 2.0 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -51,6 +51,17 @@ Chaque appareil a ses propres données. Pour passer de l'iPhone au Mac, faites d
 ## 5. Mettre à jour
 
 Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au début de `sw.js`, par exemple `immopilot-1.4.1`. L'application installée récupère la nouvelle version à sa prochaine ouverture avec une connexion. Les clés de stockage `immopilot:v1` et `immopilot-docs` ne changent pas, donc vos données sont conservées.
+
+## Nouveautés de la 2.0 : affichage simplifié et bascule d'année
+
+- Sélecteur d'année (2026, 2025…) sur Location, Finances, Travaux, Historique et la fiche du bien. L'année passe toute seule au 1er janvier ; les années précédentes restent consultables.
+- Fiscalité : jusqu'à fin juin, l'année proposée est celle des revenus à déclarer (l'année précédente). « L'essentiel » en haut (régime, résultat, cases 2042), le détail 2044 replié par bien.
+- Travaux rangés par ligne de la 2044 (à classer, 224, 224 bis, 229, non déductible) avec totaux, badges et nombre de photos ; « Classer » et « Photos » dans la fiche.
+- Dépenses groupées par nature avec totaux, une ligne « Agence · mois » par compte rendu ; les plus anciennes se replient.
+- Loyers de l'année avec total encaissé et mois manquants signalés en orange.
+- Baux : le bail en cours en haut, les anciens locataires regroupés ; « Papiers » et « États des lieux » dans la fiche du bail.
+- Fiche du bien : carte résumé (locataire, loyer, cash-flow, gestion, échéance), sections fermées avec leur total.
+- Historique replié par mois avec le solde ; Alertes groupées (à faire maintenant, à prévoir, pour information).
 
 ## Nouveautés de la 1.9.9 : aides guidées
 

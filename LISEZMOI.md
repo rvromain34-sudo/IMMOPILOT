@@ -1,4 +1,4 @@
-# ImmoPilot 2.4.2 : version installable (PWA)
+# ImmoPilot 2.5 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -51,6 +51,15 @@ Chaque appareil a ses propres données. Pour passer de l'iPhone au Mac, faites d
 ## 5. Mettre à jour
 
 Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au début de `sw.js`, par exemple `immopilot-1.4.1`. L'application installée récupère la nouvelle version à sa prochaine ouverture avec une connexion. Les clés de stockage `immopilot:v1` et `immopilot-docs` ne changent pas, donc vos données sont conservées.
+
+## Version 2.5
+
+- Accueil sur un seul écran, de l’iPhone SE au Mac : plus de « Bonjour », six tuiles (Biens, Échéances, Fiscalité, Documents, Cash-flow, Sauvegarde). De janvier à juin, la tuile Fiscalité devient « Clôturer l’année ».
+- Mes échéances : tout ce qui arrive (paiements, révision IRL, fin de bail, assurances, taxe foncière, déclaration, diagnostics). Vous cochez ce que vous voulez et seules ces dates partent dans un fichier calendrier (.ics) avec un rappel 3 jours avant. Rien n’est ajouté sans votre choix.
+- Déclaration d’occupation (impots.gouv.fr, « Gérer mes biens immobiliers ») : rappel après un changement de locataire, à faire avant le 1er juillet de l’année suivante, avec un bouton « C’est fait ».
+- Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
+- Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
+- Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
 
 ## Correctif 2.4.2
 

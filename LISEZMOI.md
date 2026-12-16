@@ -1,4 +1,4 @@
-# ImmoPilot 1.9.7 : version installable (PWA)
+# ImmoPilot 1.9.8 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -51,6 +51,13 @@ Chaque appareil a ses propres données. Pour passer de l'iPhone au Mac, faites d
 ## 5. Mettre à jour
 
 Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au début de `sw.js`, par exemple `immopilot-1.4.1`. L'application installée récupère la nouvelle version à sa prochaine ouverture avec une connexion. Les clés de stockage `immopilot:v1` et `immopilot-docs` ne changent pas, donc vos données sont conservées.
+
+## Nouveautés de la 1.9.8
+
+- Aide au classement des travaux : sur chaque ligne de travaux (et dans Fiscalité), « Classer (aide) » pose quelques questions simples et conclut en clair (déductible ligne 224 ou 224 bis, appel du syndic en ligne 229, non déductible, à amortir en meublé), avec la raison en une phrase. Règles : CGI art. 31, BOFiP BOI-RFPI-BASE-20-30, notice des revenus fonciers ; plafond de déficit de 21 400 € pour la rénovation énergétique (passage de E, F ou G à A-D) jusqu'au 31 décembre 2027.
+- Les mentions fiscales des travaux sont affichées en clair : « déductible (classé) », « à classer », « à amortir ».
+- Bien géré par une agence : plus d'alerte sur l'entretien de la chaudière, l'agence s'en charge.
+- Attestation d'entretien de chaudière : si vous la déposez, l'app lit la date et met à jour la fiche du bien (rangée dans Diagnostics).
 
 ## Nouveautés de la 1.9.7
 

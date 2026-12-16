@@ -1,4 +1,4 @@
-# ImmoPilot 1.9.4 : version installable (PWA)
+# ImmoPilot 1.9.5 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -51,6 +51,16 @@ Chaque appareil a ses propres données. Pour passer de l'iPhone au Mac, faites d
 ## 5. Mettre à jour
 
 Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au début de `sw.js`, par exemple `immopilot-1.4.1`. L'application installée récupère la nouvelle version à sa prochaine ouverture avec une connexion. Les clés de stockage `immopilot:v1` et `immopilot-docs` ne changent pas, donc vos données sont conservées.
+
+## Nouveautés de la 1.9.5
+
+- Lecture en lot corrigée : « Lire les documents rangés » et le dépôt de plusieurs fichiers ne s'arrêtent plus après le premier document enregistré. Les photos et scans (taxe foncière, factures scannées) sont lus automatiquement par OCR pendant le lot, et un texte déjà reconnu est réutilisé.
+- Appels de fonds du syndic : le relevé de compte est relu ligne par ligne (solde antérieur, versements, régularisation), chaque appel est daté de son paiement réel, et les appels de travaux ne sont plus comptés deux fois.
+- DPE : la fiche du bien reçoit la classe climat (GES), la date de fin de validité, le n° ADEME, les consommations, le coût annuel estimé, le diagnostiqueur, les équipements (chauffage, eau chaude, ventilation) et les travaux recommandés. Conséquences de la loi Climat affichées (G non décent depuis 2025, F en 2028, E en 2034, gel des loyers F et G). L'alerte « DPE non renseigné » est plus claire.
+- Documents rangés par thème : Gérance, Syndic et copropriété, Diagnostics, Impôts et taxes, Travaux et factures, Bail et locataire, Assurances, Banque et crédit, Achat et acte, Autres. Le thème se change dans la fiche du document.
+- Bouton « + » rond pour ajouter (en haut de chaque écran ou de chaque rubrique) et bouton retour « ‹ » façon iPhone sur les écrans secondaires, avec balayage depuis le bord gauche.
+- Carte « Bailleur » expliquée : c'est vous, le propriétaire.
+- Historique : tous les événements passés, plus seulement depuis 2026.
 
 ## Nouveautés de la 1.9.4
 

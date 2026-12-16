@@ -1,4 +1,4 @@
-# ImmoPilot 1.9.5 : version installable (PWA)
+# ImmoPilot 1.9.6 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -51,6 +51,15 @@ Chaque appareil a ses propres données. Pour passer de l'iPhone au Mac, faites d
 ## 5. Mettre à jour
 
 Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au début de `sw.js`, par exemple `immopilot-1.4.1`. L'application installée récupère la nouvelle version à sa prochaine ouverture avec une connexion. Les clés de stockage `immopilot:v1` et `immopilot-docs` ne changent pas, donc vos données sont conservées.
+
+## Nouveautés de la 1.9.6
+
+- « Lire les documents rangés » relit tous les documents et enregistre automatiquement ce qu'ils contiennent, sans valider chaque document. Les points douteux sont listés dans le bilan final. Relancer ne crée aucun doublon. Les états des lieux et factures sont lus après les comptes rendus, pour être rattachés au bon bail.
+- Formulaires façon iPhone : « ‹ Annuler » en haut à gauche, « Enregistrer » en haut à droite. Retour « ‹ » sur tous les écrans secondaires (papiers, états des lieux, amortissement, photos…).
+- Les rubriques d'un bien sont refermées à chaque ouverture.
+- Liste des biens en cartes résumé : nom, ville, gestion, locataire, loyer charges comprises et nombre d'alertes.
+- Points « Vérifiez » : réponse directe sur place (ex. Nue / Meublée, « C’est bon », « Ne pas enregistrer ») ; un simple point à vérifier ne décoche plus l'élément.
+- Accueil : la section « Urgent » est retirée, la carte « Alertes » suffit et s'ouvre d'un toucher.
 
 ## Nouveautés de la 1.9.5
 

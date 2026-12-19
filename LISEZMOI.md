@@ -1,4 +1,4 @@
-# ImmoPilot 2.5 : version installable (PWA)
+# ImmoPilot 2.5.1 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,18 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Correctif 2.5.1 : démarrage
+
+- L'application ne restait plus sur un écran noir puis blanc : un bail sans date de début, un loyer sans mois, une date illisible (par exemple au format JJ/MM/AAAA) ou un élément rattaché à un bien absent faisaient planter l'accueil. Ces données sont désormais lues sans erreur, et rien n'est effacé.
+- Si un écran ne peut pas s'afficher, un message « Affichage impossible » apparaît avec la barre d'onglets, un retour à l'accueil et un accès à la sauvegarde, au lieu d'un écran vide.
+- Hors connexion : l'application s'ouvre tout de suite depuis la copie enregistrée sur l'appareil, sans attendre le réseau. Les mises à jour se téléchargent en arrière-plan et s'appliquent à l'ouverture suivante.
+- Les fichiers de l'installation hors connexion sont toujours pris sur le serveur (jamais dans un cache ancien), et une page redirigée ne bloque plus Safari.
+
+### Si l'app reste blanche sur l'iPhone après la mise à jour
+
+1. Fermez l'app (balayez-la vers le haut dans le sélecteur d'apps), puis rouvrez-la avec le réseau. Recommencez une deuxième fois : la première ouverture télécharge la mise à jour, la deuxième l'affiche.
+2. Si rien ne change : supprimez l'app de l'écran d'accueil (appui long, Supprimer l'app), puis réinstallez-la depuis Safari (Partager, Sur l'écran d'accueil). Attention, cela efface les données de l'app sur cet iPhone : restaurez ensuite votre dernier fichier de sauvegarde (Plus, Sauvegarde, Restaurer).
 
 ## Correctif 2.4.2
 

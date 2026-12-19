@@ -71,7 +71,7 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 ### Si l'app reste blanche sur l'iPhone après la mise à jour
 
 1. Fermez l'app (balayez-la vers le haut dans le sélecteur d'apps), puis rouvrez-la avec le réseau. Recommencez une deuxième fois : la première ouverture télécharge la mise à jour, la deuxième l'affiche.
-2. Si rien ne change : Réglages, Apps, Safari, Avancé, Données des sites web, cherchez « github.io » et supprimez-le. Attention, cela efface aussi les données de l'app sur cet iPhone : faites d'abord une sauvegarde si l'app s'ouvre encore, ou gardez votre dernier fichier de sauvegarde pour le restaurer.
+2. Si rien ne change : supprimez l'app de l'écran d'accueil (appui long, Supprimer l'app), puis réinstallez-la depuis Safari (Partager, Sur l'écran d'accueil). Attention, cela efface les données de l'app sur cet iPhone : restaurez ensuite votre dernier fichier de sauvegarde (Plus, Sauvegarde, Restaurer).
 
 ## Correctif 2.4.2
 

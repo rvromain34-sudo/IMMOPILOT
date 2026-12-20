@@ -1,4 +1,4 @@
-# ImmoPilot 2.5.2 : version installable (PWA)
+# ImmoPilot 2.5.3 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,12 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Correctif 2.5.3 : données incomplètes signalées, jamais effacées
+
+- Dates : plus de formats reconnus (2026-3-5, 05-03-2026, 2026/03/05, date avec heure ; pour un mois : 11/2026 ou une date complète). Une date qui reste illisible n'est plus vidée : elle est mise de côté et une alerte « Date illisible » l'affiche, avec « Corriger » et « Oublier ». Le correctif 2.5.1 pouvait effacer ces dates au premier enregistrement.
+- Bail rattaché à un bien supprimé : il n'est plus compté dans les loyers attendus, le prévisionnel, les alertes ni les échéances. Une alerte « Rattacher » permet de le relier à un bien. Il reste enregistré.
+- Loyer sans mois : une alerte le signale (il n'entre dans aucun total), avec un bouton « Indiquer le mois ».
 
 ## Correctif 2.5.2 : écran Meublé (LMNP)
 

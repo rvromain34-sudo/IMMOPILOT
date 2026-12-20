@@ -1,4 +1,4 @@
-# ImmoPilot 2.5.1 : version installable (PWA)
+# ImmoPilot 2.5.2 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,10 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Correctif 2.5.2 : écran Meublé (LMNP)
+
+- Sur iPhone, le tableau des biens meublés (Bien, Type, Recettes, Micro-BIC, Charges) ne fait plus déborder la page : il défile seul de gauche à droite dans sa carte, comme les autres tableaux.
 
 ## Correctif 2.5.1 : démarrage
 

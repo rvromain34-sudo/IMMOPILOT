@@ -1,4 +1,4 @@
-# ImmoPilot 2.6.0 : version installable (PWA)
+# ImmoPilot 2.6.1 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,16 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version d'essai 2.6.1 : échéances vers le Calendrier d'Apple
+
+Dans l'application installée, le fichier calendrier partait dans le menu de partage, qui ne propose pas Calendrier. Échéances, puis « Ajouter au Calendrier », propose maintenant trois méthodes à essayer sur iPhone :
+
+- **A · Ouvrir dans Calendrier** : une page de l'app s'ouvre avec « Ajouter au Calendrier » et « Revenir à ImmoPilot ». Si le texte du fichier s'affiche au lieu du Calendrier, fermez l'app puis rouvrez-la : rien n'est perdu.
+- **B · Ouvrir le fichier directement.**
+- **C · Enregistrer le fichier** (comme avant), puis l'ouvrir depuis Fichiers ou par Mail.
+
+Seule la méthode qui marche sera gardée dans la version suivante.
 
 ## Version 2.6 : expéditeur reconnu, document rangé, fiche remplie
 

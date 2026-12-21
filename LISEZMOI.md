@@ -1,4 +1,4 @@
-# ImmoPilot 2.7.1 : version installable (PWA)
+# ImmoPilot 2.7.2 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,13 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Correctif 2.7.2 : récapitulatif 2044 en PDF
+
+- « Exporter le récapitulatif » produit un PDF au lieu d'un fichier HTML. Même contenu : lignes de la 2044 par bien et total, cases de la 2042, déficits reportables, travaux (ligne 400), intérêts d'emprunt (ligne 410).
+- Page en paysage à partir de 4 biens, pour que les colonnes tiennent.
+- Tableau soigné : traits horizontaux, une ligne sur deux teintée, montants nuls en « – », « à saisir » en orange, déficits en rouge, totaux séparés par un trait.
+- Restent dans leur format : échéances (.ics, lu par le Calendrier), sauvegarde (.json, rechargée par l'app), écritures (.csv, pour un tableur ou un comptable), documents rangés (format d'origine).
 
 ## Correctif 2.7.1 : affichage (Recopier, Clôture, listes)
 

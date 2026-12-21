@@ -1,4 +1,4 @@
-# ImmoPilot 2.7.0 : version installable (PWA)
+# ImmoPilot 2.7.1 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,11 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Correctif 2.7.1 : « Recopier ma déclaration » plus lisible
+
+- Une case par ligne : numéro de ligne en gros à gauche, montant en gros à droite, libellé en petit dessous. Plus de texte collé au montant.
+- Une ligne cochée s'estompe et son montant est barré. Les montants à 0 sont en gris.
 
 ## Version 2.7 : la 2044 ligne par ligne
 

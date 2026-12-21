@@ -1,4 +1,4 @@
-# ImmoPilot 2.6.2 : version installable (PWA)
+# ImmoPilot 2.7.0 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,16 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.7 : la 2044 ligne par ligne
+
+- Fiscalité, chaque ligne de la 2044 s'ouvre sur son détail : les montants retenus, avec leur date et leur document, et ce qui a été écarté, avec la raison (loyer encaissé l'année suivante, date d'encaissement manquante, dépense pas encore payée, agrandissement, taxe d'ordures ménagères, fonds de travaux ALUR…). Le détail retombe toujours sur le total de la ligne ; sinon, l'app le signale.
+- En tête de chaque bien, la liste des points à régler, chacun avec son bouton « Corriger » : ce qui peut changer un montant passe avant les justificatifs.
+- Bloc « Dépenses sans ligne » : les dépenses que l'app ne range dans aucune ligne (catégories Entretien, Frais bancaires, Divers). À vérifier selon leur nature ; une réparation saisie en Travaux entre en 224.
+- Dans Finances et Travaux, chaque dépense indique sa ligne : « → ligne 223 », « → ligne 229 une fois payée », « → non déductible »…
+- Une dépense classée « Taxe foncière » dont le libellé parle d'ordures ménagères (sans « hors ») est signalée à vérifier.
+- Nouveau bouton « Recopier ma déclaration » : les montants dans l'ordre du formulaire, bien par bien, puis la 2042. Vous cochez chaque case recopiée ; les coches restent enregistrées.
+- Les lignes suivent la notice des revenus 2025, à revérifier sur celle des revenus 2026 quand elle paraîtra. Estimation indicative, pas une validation fiscale.
 
 ## Correctif 2.6.2 : échéances dans le Calendrier d'Apple
 

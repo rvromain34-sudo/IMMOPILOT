@@ -1,4 +1,4 @@
-# ImmoPilot 2.5.3 : version installable (PWA)
+# ImmoPilot 2.6.0 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,16 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.6 : expéditeur reconnu, document rangé, fiche remplie
+
+- À la lecture d'un PDF, l'app reconnaît l'expéditeur : par son logo s'il a déjà été vu, par le texte du logo (lecture sur l'appareil, application installée seulement), ou par le nom d'un syndic, d'une agence, d'un contact, d'une entreprise de travaux ou d'une banque connus en en-tête.
+- Le document est rangé tout seul : thème (Syndic et copropriété, Gérance, Travaux et factures…) et bien, si l'expéditeur ne s'occupe que d'un de vos biens. Un bouton « Annuler le rangement » (ou « Ce n'est pas lui ») défait tout.
+- Logo inconnu : dites une fois qui l'envoie, l'app retient le logo (une empreinte de l'image, rien n'est envoyé). Les documents suivants avec ce logo sont rangés tout seuls, y compris en dépôt groupé dans Documents.
+- Coordonnées de l'expéditeur lues dans l'en-tête et le pied de page : nom, interlocuteur, téléphone, courriel, adresse, site internet, SIRET. Vos coordonnées et celles de vos locataires sont écartées. Quand le nom n'apparaît que dans le logo, il est déduit du site ou du courriel, à vérifier.
+- La fiche est pré-remplie et vous la validez : chaque coordonnée est cochée si le champ est vide, la valeur actuelle est affichée si elle diffère. Rien n'entre dans la fiche sans « Enregistrer les coordonnées ».
+- Nouveau carnet de contacts (Plus, Contacts) pour les artisans, banques, assureurs, diagnostiqueurs, notaires… Le syndic et l'agence restent dans la fiche du bien.
+- Les sauvegardes faites avant la 2.6 se restaurent normalement.
 
 ## Correctif 2.5.3 : données incomplètes signalées, jamais effacées
 

@@ -65,7 +65,7 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 
 - « Exporter le récapitulatif » produit un PDF au lieu d'un fichier HTML. Même contenu : lignes de la 2044 par bien et total, cases de la 2042, déficits reportables, travaux (ligne 400), intérêts d'emprunt (ligne 410).
 - Page en paysage à partir de 4 biens, pour que les colonnes tiennent.
-- Tableau soigné : traits horizontaux, une ligne sur deux teintée, montants nuls en « – », « à saisir » en orange, déficits en rouge, totaux séparés par un trait.
+- Tableau quadrillé : textes et chiffres centrés en hauteur dans chaque case, montants alignés à droite (virgules les unes sous les autres), en-têtes et numéros de ligne centrés, montants nuls en « – », « à saisir » en orange, déficits en rouge, totaux séparés par un trait.
 - Restent dans leur format : échéances (.ics, lu par le Calendrier), sauvegarde (.json, rechargée par l'app), écritures (.csv, pour un tableur ou un comptable), documents rangés (format d'origine).
 
 ## Correctif 2.7.1 : affichage (Recopier, Clôture, listes)

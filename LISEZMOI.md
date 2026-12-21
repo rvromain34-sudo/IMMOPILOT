@@ -1,4 +1,4 @@
-# ImmoPilot 2.7.2 : version installable (PWA)
+# ImmoPilot 2.7.4 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,29 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Correctif 2.7.4 : suggestions d'après la liste des charges récupérables
+
+Source : décret n° 87-713 du 26 août 1987, annexe (liste limitative des charges récupérables), en vigueur au 21/12/2026.
+
+- Une dépense d'entretien encore « À vérifier » reçoit une suggestion, avec la section du décret citée :
+  - « probablement refacturable » : joints, clapets, flotteurs, bilames, pistons, membranes, allumage piézo (III-2 b) ; groupe de sécurité, réglage de chasse d'eau, dépannage (III-2 a) ; VMC et conduits de ventilation, interphone, digicode (VII-2) ; désinsectisation, désinfection, vidange de fosse (VI) ; droit de bail, taxe de balayage (VIII) ;
+  - « probablement pas refacturable » : remplacement d'un équipement (chaudière, chauffe-eau, radiateur, robinet, sanitaires…), sauf s'il s'agit de joints ou de pièces de la liste (art. 2 e).
+- Diagnostics : absents de la liste limitative, donc non refacturables. La question n'est plus posée.
+- Aucun cas listé (entretien annuel de chaudière individuelle, ramonage de cheminée, peinture…) : la question reste posée, sans suggestion.
+- Une suggestion ne change jamais le calcul : seule la réponse « Oui » saisie dans la fiche retire la dépense de la 2044.
+
+## Correctif 2.7.3 : entretien, charges refacturables et diagnostics dans la 2044
+
+Règles prises dans l'article 31 du Code général des impôts (version en vigueur depuis le 21 février 2026) et dans le BOFiP (BOI-RFPI-BASE-20-30-10 et BOI-RFPI-BASE-20-40).
+
+- Dépenses de catégorie « Entretien » payées : comptées en ligne 224 (elles n'étaient rattachées à aucune ligne).
+- Nouveau champ « Refacturable au locataire » sur chaque dépense et chaque chantier. Oui : écartée de la 2044, avec la raison (non déductible quand le locataire la rembourse). Non : comptée. À vérifier : comptée, et signalée en point à régler.
+- Refacturable payée quand le logement est vide, ou l'année du départ du locataire : signalée comme déductible (BOFiP § 70 et § 30), ligne à confirmer sur la notice 2044.
+- Diagnostics (DPE, plomb, amiante, termites, gaz, électricité, risques) : dépenses d'entretien, en ligne 224, même saisis en « Divers ».
+- Électroménager remplacé : signalé, son remplacement n'est pas déductible.
+- Dépôt de garantie retenu : signalé pour vérifier le motif (retenue pour charges : recette puis déduction, ou ni l'un ni l'autre).
+- Tri automatique des factures : les expressions de plusieurs mots (« remise en état », « pompe à chaleur », « cuisine équipée »…) sont de nouveau reconnues.
 
 ## Correctif 2.7.2 : récapitulatif 2044 en PDF
 

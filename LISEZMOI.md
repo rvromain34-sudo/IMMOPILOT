@@ -61,10 +61,12 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
 
-## Correctif 2.7.1 : « Recopier ma déclaration » plus lisible
+## Correctif 2.7.1 : affichage (Recopier, Clôture, listes)
 
 - Une case par ligne : numéro de ligne en gros à gauche, montant en gros à droite, libellé en petit dessous. Plus de texte collé au montant.
 - Une ligne cochée s'estompe et son montant est barré. Les montants à 0 sont en gris.
+- Clôture de l'année : le libellé des papiers à réclamer n'est plus coupé par le bouton (le bouton passe dessous). Pastilles vertes de nouveau rondes.
+- Listes (Finances, Location, Historique, Échéances) : titres sur 3 lignes au lieu de 2 avant d'être coupés.
 
 ## Version 2.7 : la 2044 ligne par ligne
 

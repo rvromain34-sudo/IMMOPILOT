@@ -278,6 +278,15 @@ a.btnlien{display:inline-block;background:var(--soft);color:var(--blue);border-r
 #app .cpl .cpt b{color:var(--ink);font-weight:600}
 #app label.cpl:has(input:checked) .cpn,#app label.cpl:has(input:checked) .cpv,#app label.cpl:has(input:checked) .cpt{opacity:.4}
 #app label.cpl:has(input:checked) .cpv{text-decoration:line-through}
+span.dot,span.dot.ok,span.dot.ko,span.dot.or{display:inline-block;width:11px;height:11px;padding:0;border-radius:50%;font-size:0;line-height:0;white-space:normal}
+span.dot.ok{background:var(--ok)}span.dot.ko{background:var(--ko)}span.dot.or{background:#ff9f0a}
+#app .card.lr.clo{padding-right:16px}
+.lr.clo .hd{align-items:flex-start}
+.lr.clo .hd>.dot{margin-top:6px}
+.lr.clo .tt b{display:block;-webkit-line-clamp:unset;overflow:visible}
+.lr.clo .cloa{margin-top:8px}
+.lr.clo .cloa button{margin:0}
+.lr .tt b{-webkit-line-clamp:3}
 </style></head><body><nav id="nav"></nav><main id="app"></main><script>/* 2.5.1 : si l’application ne démarre pas, afficher un message au lieu d’un écran vide */
 window.__ipErr=[];window.addEventListener('error',function(e){window.__ipErr.push((e.message||'Erreur')+(e.lineno?' (ligne '+e.lineno+')':''));setTimeout(function(){var a=document.getElementById('app');if(a&&!a.firstChild&&!window.__ipOk){a.innerHTML='<div style="padding:24px;font:16px -apple-system,system-ui,sans-serif"><h1>ImmoPilot ne démarre pas</h1><p>Vos données ne sont pas effacées : elles restent sur cet appareil.</p><p>Fermez l’application (balayez-la vers le haut), puis rouvrez-la avec le réseau. Si le problème persiste, mettez à jour iOS dans Réglages, Général, Mise à jour logicielle.</p><p style="color:#8a8a8e;font-size:13px">Détail : '+String(window.__ipErr[0]).replace(/[<>&]/g,'')+'</p><button onclick="location.reload()" style="font:inherit;padding:12px 18px;border-radius:12px;border:0;background:#0a7cff;color:#fff">Réessayer</button></div>'}},50)});</script><script>
 const KEY='immopilot:v1',$=id=>document.getElementById(id);
@@ -566,7 +575,7 @@ async function bilanPDF(an){const A=String(an),B=[{t:`Bilan ${an}`,b:1,s:18},{t:
 function ecranCloture(){const an=+today.slice(0,4)-(+today.slice(5,7)<=6?1:0),A=String(an),L=[];
  const man=sum(db.biens,b=>{let n=0;for(let m=1;m<=12;m++){const p=`${A}-${String(m).padStart(2,'0')}`;if(p>=today.slice(0,7))break;if(db.baux.some(x=>x.bien===b.id&&(x.debut||'').slice(0,7)<=p&&(!x.fin||x.fin.slice(0,7)>=p))&&!db.loyers.some(l=>l.bien===b.id&&l.periode===p))n++}return n});
  const aq=db.travaux.filter(t=>cleDate(t).startsWith(A)&&grpT(t)==='aq').length,prev=db.depenses.filter(d=>d.statut==='Prévue'&&cleDate(d).startsWith(A)&&cleDate(d)<today).length;
- const ligne=(ok,t,act)=>`<div class="card lr"><div class="hd"><span class="dot ${ok?'ok':'or'}" style="margin-top:6px"></span><div class="tt"><b>${t}</b></div>${act||''}</div></div>`;
+ const ligne=(ok,t,act)=>`<div class="card lr clo"><div class="hd"><span class="dot ${ok?'ok':'or'}"></span><div class="tt"><b>${t}</b>${act?`<div class="cloa">${act}</div>`:''}</div></div></div>`;
  let h=`<p class="m">Ce qui reste ouvert sur ${an}, à boucler avant la déclaration du printemps ${an+1}.</p><div class="grh"><span>Vos comptes ${an}</span></div>`+
   ligne(!man,man?`${man} mois de loyer sans compte rendu ni paiement`:'Tous les loyers sont enregistrés',man?'<button class="s" data-tab="Location" data-osec="Location|Loyers">Voir</button>':'')+
   ligne(!aq,aq?`${aq} travaux à classer`:'Tous les travaux sont classés',aq?'<button class="s" data-tab="Travaux">Classer</button>':'')+

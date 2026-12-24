@@ -1,4 +1,4 @@
-# ImmoPilot 2.7.4 : version installable (PWA)
+# ImmoPilot 2.7.5 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,12 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Correctif 2.7.5 : compte rendu de gérance compté deux fois
+
+- Un PDF imprimé depuis un courriel peut contenir le même relevé deux fois (aperçu coupé, puis pièce jointe). Le relevé n'est plus compté qu'une fois, et l'app l'indique dans « Lu dans le document ».
+- Les loyers et charges du bail ne sont plus doublés non plus.
+- Pour corriger un mois déjà enregistré en double : relisez le même document. L'app propose la correction du loyer du mois et du bail. Rien n'est modifié sans votre validation.
 
 ## Correctif 2.7.4 : suggestions d'après la liste des charges récupérables
 

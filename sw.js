@@ -1,5 +1,5 @@
 // ImmoPilot : fonctionne hors connexion. Changez VERSION à chaque livraison.
-const VERSION = 'immopilot-2.7.4';
+const VERSION = 'immopilot-2.7.5';
 const FICHIERS = ['./', 'index.html', 'manifest.webmanifest', 'vendor/pdfjs/pdf.min.js', 'vendor/fonts/inter-latin-wght-normal.woff2', 'vendor/fonts/inter-latin-ext-wght-normal.woff2', 'vendor/pdfjs/pdf.worker.min.js',
   'icons/apple-touch-icon.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/icon-maskable-192.png', 'icons/favicon-32.png', 'icons/favicon-16.png', 'favicon.ico'];
 // Installation : chaque fichier est demandé au serveur (pas au cache du navigateur), pour ne jamais mélanger deux versions.

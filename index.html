@@ -245,7 +245,7 @@ details.grp.old[open]>summary::after{transform:translateY(-20%) rotate(-135deg)}
 #tbar .retour .rl{display:none}
 
 /* 2.5 */
-label.card.ech{display:block;cursor:pointer}.ech .hd{align-items:flex-start;gap:12px}.ech input.echk{width:22px;height:22px;margin:2px 0 0;flex:none;accent-color:var(--blue)}
+label.card.ech{display:block;cursor:pointer;color:var(--ink);font-size:15px}.ech .hd{align-items:flex-start;gap:12px}.ech input.echk{width:22px;height:22px;margin:2px 0 0;flex:none;accent-color:var(--blue)}
 .navbas{position:sticky;bottom:calc(env(safe-area-inset-bottom) + 76px);z-index:5;padding:10px 0}.navbas button{width:100%;border-radius:14px}.navbas button:disabled{opacity:.45}
 @media(min-width:768px){.navbas{bottom:12px}}
 a.btnlien{display:inline-block;background:var(--soft);color:var(--blue);border-radius:999px;padding:8px 16px;text-decoration:none;font-weight:600;font-size:15px;margin:4px 6px 4px 0}
@@ -287,6 +287,9 @@ span.dot.ok{background:var(--ok)}span.dot.ko{background:var(--ko)}span.dot.or{ba
 .lr.clo .cloa{margin-top:8px}
 .lr.clo .cloa button{margin:0}
 .lr .tt b{-webkit-line-clamp:3}
+.bell{flex:none;width:38px;height:38px;margin:-6px -6px -6px 2px;padding:0;border:0;border-radius:50%;background:transparent;display:grid;place-items:center}
+.bell svg{width:22px;height:22px;stroke:var(--mut);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.bell.on svg{stroke:#ff9f0a;fill:#ff9f0a}
 .group .big.pi{display:flex;align-items:center;gap:12px;min-height:54px;padding:9px 36px 9px 14px;border-bottom:0}
 .group .big.pi:not(:first-child)::before{content:'';position:absolute;left:56px;right:0;top:0;border-top:1px solid var(--line)}
 .group .big.pi .ico{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;flex:none}
@@ -541,11 +544,14 @@ let echSel=new Set();
 // Chaque rappel « Vu » est mémorisé par palier ; un retard revient le lendemain. Catégories au choix.
 const RAPP_J=[30,15,7,3,0],RAPP_CATS=['Paiement','Impôts','Assurances','Bail','Diagnostics','Entretien'];
 const RAPP_NOM={Paiement:'Paiements à faire',Impôts:'Impôts et déclarations',Assurances:'Assurances',Bail:'Baux (révision, fin, congé, dépôt, attestation)',Diagnostics:'Diagnostics',Entretien:'Entretien obligatoire'};
-// Rien n'est activé au départ : l'utilisateur choisit les catégories (clé rappels:on).
+// Rien n'est activé au départ. Cloche par échéance (clé cloche:<id> = on | off) ; sinon cloche allumée d'office
+// pour les catégories choisies (clé rappels:on).
 const rappOn=()=>String(db.memoire?.['rappels:on']||'').split('|').filter(Boolean);
+const cloche=(e,on=rappOn())=>{const v=memo('cloche:'+e.id);return v==='on'||(v!=='off'&&on.includes(e.cat))};
+const SVG_CLOCHE='<svg viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg>';
 const ecartJ=d=>Math.round((new Date(d+'T12:00')-new Date(today+'T12:00'))/864e5);
-function rappels(){const on=rappOn(),R=[];if(!on.length)return R;
- for(const e of sansOrphelins(()=>toutesEcheances0(1))){if(!on.includes(e.cat))continue;const j=ecartJ(e.d);if(j>30||(j<0&&e.cat!=='Paiement'&&j<-30))continue;
+function rappels(){const on=rappOn(),R=[];
+ for(const e of sansOrphelins(()=>toutesEcheances0(1))){if(!cloche(e,on))continue;const j=ecartJ(e.d);if(j>30||(j<0&&e.cat!=='Paiement'&&j<-30))continue;
   const st=j<0?'r'+today:'j'+Math.min(...RAPP_J.filter(x=>x>=j)),key='rap:'+e.id+':'+e.d;if(memo(key)===st)continue;R.push({...e,j,st,key})}
  return R.sort((a,b)=>a.j-b.j)}
 const rappQuand=r=>r.j<0?(r.cat==='Paiement'?'En retard de ':'Date passée depuis ')+(-r.j)+' jour'+(r.j<-1?'s':''):r.j===0?'Aujourd’hui':r.j===1?'Demain':'Dans '+r.j+' jours';
@@ -553,13 +559,14 @@ const rappCoul=r=>r.j<0?'color:var(--ko)':r.j<=3?'color:#ff9f0a':'';
 function rappBloc(R,max){const L=max?R.slice(0,max):R;return`<div class="ic lact rapp"><div class="tiles un">`+L.map(r=>`<div class="row lrow"><span><b style="${rappCoul(r)}">${esc(rappQuand(r))}</b> <small class="m">${fd(r.d)}</small><small class="m" style="display:block">${esc(r.t)}${r.bien?' · '+esc(r.bien):''}</small></span><button class="s" data-rapvu="${esc(r.key)}" data-rapst="${esc(r.st)}" aria-label="Rappel vu">Vu</button></div>`).join('')+(max&&R.length>max?`<div class="row lrow m tap" data-tab="Échéances">et ${R.length-max} autre${R.length-max>1?'s':''}</div>`:'')+`</div></div>`}
 function majBadge(n){try{if(navigator.setAppBadge&&window.Notification&&Notification.permission==='granted')n?navigator.setAppBadge(n):navigator.clearAppBadge()}catch(e){}}
 function rappReglages(){const on=rappOn(),nb=window.Notification&&navigator.setAppBadge,perm=nb?Notification.permission:'';
- return plier('rappels','Rappels à l’ouverture',`${on.filter(c=>RAPP_CATS.includes(c)).length} / ${RAPP_CATS.length}`,`<div class="card"><p class="m" style="margin-top:0">À chaque ouverture, l’accueil rappelle les échéances à 30, 15, 7 et 3 jours, le jour même, puis chaque jour en cas de retard. Rien n’est activé au départ : choisissez lesquelles.</p>${RAPP_CATS.map(c=>`<label class="sw"><span>${RAPP_NOM[c]}</span><input type="checkbox" role="switch" data-rapcat="${esc(c)}" ${on.includes(c)?'checked':''}></label>`).join('')}
+ return plier('rappels','Cloche allumée d’office',`${on.filter(c=>RAPP_CATS.includes(c)).length} / ${RAPP_CATS.length}`,`<div class="card"><p class="m" style="margin-top:0">Touchez la cloche d’une échéance pour être prévenu à l’ouverture de l’app : 30, 15, 7 et 3 jours avant, le jour même, puis chaque jour en cas de retard. Rien n’est activé au départ. Cloche allumée d’office pour :</p>${RAPP_CATS.map(c=>`<label class="sw"><span>${RAPP_NOM[c]}</span><input type="checkbox" role="switch" data-rapcat="${esc(c)}" ${on.includes(c)?'checked':''}></label>`).join('')}
  <p class="m">${nb?(perm==='granted'?'Le nombre de rappels s’affiche sur l’icône de l’app. Il se met à jour à chaque ouverture.':perm==='denied'?'Pastille refusée : à autoriser dans Réglages de l’iPhone, Notifications, ImmoPilot.':'<button class="s" id="rapbadge">Afficher le nombre sur l’icône</button> Il se met à jour à chaque ouverture.'):'Pastille sur l’icône : disponible seulement dans l’app installée sur l’écran d’accueil.'}</p></div>`)}
-document.addEventListener('click',e=>{const v=e.target.closest?.('[data-rapvu]');if(v){if(setMemo(v.dataset.rapvu,v.dataset.rapst))render();return}
+document.addEventListener('click',e=>{const k=e.target.closest?.('[data-cloche]');if(k){e.preventDefault();e.stopPropagation();const id=k.dataset.cloche,E=toutesEcheances().find(x=>x.id===id);if(E&&setMemo('cloche:'+id,cloche(E)?'off':'on'))render();return}
+ const v=e.target.closest?.('[data-rapvu]');if(v){if(setMemo(v.dataset.rapvu,v.dataset.rapst))render();return}
  if(e.target.id==='rapbadge')Notification.requestPermission().then(()=>render()).catch(()=>{})});
 addEventListener('change',e=>{const c=e.target.dataset?.rapcat;if(!c)return;const o=new Set(rappOn());e.target.checked?o.add(c):o.delete(c);if(setMemo('rappels:on',[...o].join('|')))render()});
 function ecranEcheances(){const E=toutesEcheances(),R=rappels(),tete=(R.length?'<h2>À voir</h2>'+rappBloc(R):'')+rappReglages();if(!E.length)return tete+'<p class="m">Aucune échéance dans les 18 prochains mois.</p>';const M={};for(const e of E)(M[e.d.slice(0,7)]??=[]).push(e);
- return tete+`<p class="m">Toutes vos dates à venir. Cochez celles à ajouter au Calendrier de votre appareil, avec des rappels 30, 15, 7 et 3 jours avant et le jour même, à 9 h : rien n’y est ajouté sans votre choix.</p>`+Object.entries(M).map(([m,L])=>`<div class="grh"><span>${capi(moisL(m+'-01'))}</span><b>${L.length}</b></div>`+L.map(e=>`<label class="card lr ech${e.d<today?' manq':''}"><div class="hd"><input type="checkbox" class="echk" data-ech="${esc(e.id)}" ${echSel.has(e.id)?'checked':''}><div class="tt"><b>${esc(e.t)}</b><div class="m">${fd(e.d)}${e.bien?' · '+esc(e.bien):''}${e.det?' · '+esc(e.det):''}</div></div><span class="bdg ${e.cat==='Paiement'?'or':e.cat==='Impôts'?'bl':'ok'}">${e.cat}</span></div></label>`).join('')).join('')+
+ return tete+`<p class="m">Toutes vos dates à venir. Touchez la cloche pour un rappel dans l’app. Cochez celles à ajouter au Calendrier de votre appareil, avec des rappels 30, 15, 7 et 3 jours avant et le jour même, à 9 h : rien n’y est ajouté sans votre choix.</p>`+Object.entries(M).map(([m,L])=>`<div class="grh"><span>${capi(moisL(m+'-01'))}</span><b>${L.length}</b></div>`+L.map(e=>`<label class="card lr ech${e.d<today?' manq':''}"><div class="hd"><input type="checkbox" class="echk" data-ech="${esc(e.id)}" ${echSel.has(e.id)?'checked':''}><div class="tt"><b>${esc(e.t)}</b><div class="m">${fd(e.d)}${e.bien?' · '+esc(e.bien):''}${e.det?' · '+esc(e.det):''}</div></div><span class="bdg ${e.cat==='Paiement'?'or':e.cat==='Impôts'?'bl':'ok'}">${e.cat}</span>${(c=>`<button type="button" class="bell${c?' on':''}" data-cloche="${esc(e.id)}" aria-pressed="${c}" aria-label="${c?'Rappel activé':'Activer le rappel'}">${SVG_CLOCHE}</button>`)(cloche(e))}</div></label>`).join('')).join('')+
  `<div class="navbas"><button type="button" id="ics" ${echSel.size?'':'disabled'}>Ajouter au Calendrier${echSel.size?' ('+echSel.size+')':''}</button></div>`}
 document.addEventListener('change',e=>{const k=e.target.dataset?.ech;if(!k)return;e.target.checked?echSel.add(k):echSel.delete(k);const b=$('ics');if(b){b.disabled=!echSel.size;b.textContent='Ajouter au Calendrier'+(echSel.size?' ('+echSel.size+')':'')}});
 // 3. Fichier calendrier (.ics) avec les seules échéances cochées, rappels à 9 h : 30, 15, 7 et 3 jours avant, et le jour même

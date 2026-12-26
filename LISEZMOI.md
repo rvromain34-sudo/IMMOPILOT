@@ -66,7 +66,8 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - À chaque ouverture, l'accueil affiche les échéances qui approchent : 30, 15, 7 et 3 jours avant, puis le jour même. Les 3 plus urgentes sont visibles, les autres dans Échéances, rubrique « À voir ».
 - Retard : un paiement non réglé est rappelé chaque jour, en rouge, tant qu'il n'est pas marqué payé. Les autres dates passées (bail, diagnostics…) le sont pendant 30 jours.
 - Bouton « Vu » : le rappel disparaît jusqu'au palier suivant. Un retard revient le lendemain.
-- Choix des rappels dans Échéances, « Rappels à l'ouverture » : paiements, impôts, assurances, baux, diagnostics, entretien.
+- Choix des rappels dans Échéances, « Rappels à l'ouverture » : paiements, impôts, assurances, baux, diagnostics, entretien. Rien n'est activé au départ.
+- Onglet Plus : lignes façon Réglages de l'iPhone, avec une icône de couleur par rubrique et un compteur rouge sur Alertes et Échéances.
 - Pastille sur l'icône (app installée sur l'écran d'accueil, après autorisation) : nombre de rappels, mis à jour à chaque ouverture.
 - Calendrier d'Apple : chaque échéance cochée est ajoutée avec 5 rappels à 9 h (30, 15, 7 et 3 jours avant, et le jour même). Nombre de rappels gardés par l'iPhone à vérifier.
 - Limite d'iOS : une app web ne peut pas programmer une notification à l'avance sans serveur. Les rappels de l'app apparaissent donc à l'ouverture ; ceux du Calendrier arrivent même app fermée.

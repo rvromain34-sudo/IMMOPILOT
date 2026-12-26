@@ -1,4 +1,4 @@
-# ImmoPilot 2.7.8 : version installable (PWA)
+# ImmoPilot 2.7.9 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,11 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Correctif 2.7.9 : prochain rappel affiché
+
+- Chaque échéance à cloche allumée indique, en orange, ce qui va se passer : « Rappel en cours », « Rappel vu : prochain le … », « Rappel à partir du … (30 jours avant) ».
+- Avant, un rappel marqué « Vu » disparaissait sans trace jusqu'au palier suivant : on pouvait croire que les rappels ne marchaient pas.
 
 ## Version 2.7.7 : bandeau de rappel façon notification Apple
 

@@ -1,4 +1,4 @@
-# ImmoPilot 2.7.7 : version installable (PWA)
+# ImmoPilot 2.7.8 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -65,7 +65,7 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 
 - À l'ouverture de l'app, un bandeau glisse en haut de l'écran, comme une notification Apple, avec le rappel le plus urgent (échéances à cloche allumée) et le nombre d'autres rappels.
 - Seulement sur l'Accueil et sur Échéances ; il disparaît si l'on change de page. Jamais par-dessus l'écran verrouillé.
-- Une fois par ouverture, et de nouveau après plus d'une heure en arrière-plan.
+- À chaque ouverture, y compris au retour dans l'app après l'avoir quittée sans la fermer (2.7.8 ; en 2.7.7, seulement après plus d'une heure).
 - « Vu » : ce rappel est mémorisé pour son palier. « Ouvrir » : écran Échéances. Croix ou glissement vers le haut : fermé, il reviendra à la prochaine ouverture.
 
 ## Version 2.7.6 : rappels d'échéances

@@ -68,7 +68,7 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Bouton « Vu » : le rappel disparaît jusqu'au palier suivant. Un retard revient le lendemain.
 - Cloche sur chaque échéance (écran Échéances) : un appui allume ou éteint son rappel. Rien n'est activé au départ.
 - Réglage « Cloche allumée d'office » : les échéances d'un type choisi (paiements, impôts, assurances, baux, diagnostics, entretien) arrivent cloche allumée ; une cloche éteinte à la main le reste.
-- Échéances : titres de nouveau lisibles (ils étaient grisés par le style des formulaires).
+- Échéances : titres de nouveau lisibles (ils étaient grisés par le style des formulaires) ; bouton « Ajouter au Calendrier » opaque, sur une bande de fond, sans texte visible à travers.
 - Onglet Plus : lignes façon Réglages de l'iPhone, avec une icône de couleur par rubrique et un compteur rouge sur Alertes et Échéances.
 - Pastille sur l'icône (app installée sur l'écran d'accueil, après autorisation) : nombre de rappels, mis à jour à chaque ouverture.
 - Calendrier d'Apple : chaque échéance cochée est ajoutée avec 5 rappels à 9 h (30, 15, 7 et 3 jours avant, et le jour même). Nombre de rappels gardés par l'iPhone à vérifier.

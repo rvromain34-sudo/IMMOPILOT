@@ -1,4 +1,4 @@
-# ImmoPilot 2.11.0 : version installable (PWA)
+# ImmoPilot 2.12.0 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,14 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.12.0 : état des lieux selon le décret n° 2016-382 (étape 4)
+
+- Photos dans le PDF de l'état des lieux, deux par ligne sous chaque pièce ; réduites à l'import (1 600 px) pour limiter la place ; « 3 conseillées, davantage pour une grande pièce ».
+- Mentions du décret (art. 2) : type, date, logement, nom et domicile du bailleur, mandataire éventuel, compteurs, clés et moyens d'accès (détail et destination), état de chaque pièce, signatures ; à la sortie, nouvelle adresse du locataire et date de l'état des lieux d'entrée. L'éditeur signale ce qui manque, dont les pièces non décrites.
+- Meublé : inventaire et état détaillé du mobilier (loi de 1989, art. 25-5), repris de l'entrée à la sortie.
+- Rappels : remise à chaque partie à la signature (décret, art. 3) ; le locataire peut faire compléter l'état des lieux d'entrée pendant 10 jours, et les éléments de chauffage pendant le premier mois de chauffe (loi de 1989, art. 3-2).
+- Correctif : « État des lieux de entrée » devient « État des lieux d'entrée ».
 
 ## Version 2.11.0 : du candidat retenu au bail (étape 3)
 

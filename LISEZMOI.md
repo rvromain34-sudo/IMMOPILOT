@@ -1,4 +1,4 @@
-# ImmoPilot 2.8.0 : version installable (PWA)
+# ImmoPilot 2.8.1 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,12 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.8.1 : régularisation des charges du locataire
+
+- Une régularisation des charges du locataire est neutre pour l'impôt : charges récupérables (BOFiP BOI-RFPI-BASE-20-40, § 1). Elle n'entre dans aucune ligne de la 2044.
+- Nouveau champ « Sens de l'argent » (visible seulement sur une régularisation) : « Le locataire m'a payé » la compte en recette du cash-flow, « J'ai remboursé le locataire » en sortie. Alerte à deux boutons tant que le sens n'est pas indiqué.
+- Ligne 230 : si l'année précédente était au micro-foncier, aucune provision n'a été déduite, donc rien à régulariser (CGI, art. 31, I-1° a quater).
 
 ## Version 2.8.0 : assurances PNO et loyers impayés
 

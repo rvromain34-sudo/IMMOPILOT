@@ -1,4 +1,4 @@
-# ImmoPilot 2.13.1 : version installable (PWA)
+# ImmoPilot 2.14.0 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,17 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.14.0 : autres locations, prêtes à recevoir leurs textes
+
+- Nouveaux types de bien : Local commercial, Local professionnel. L'annonce propose l'usage adapté.
+- Écran « Autres locations » (registre des textes, annonce d'un local ou d'un garage, ou « Retenir » sur une telle annonce) : garage ou parking loué seul, local commercial, local professionnel, terrain. Pour chaque étape : disponible, ou textes attendus avec un lien de recherche officiel (Légifrance, INSEE).
+- Garage loué avec le logement par le même bailleur : il suit le bail d'habitation (loi de 1989, art. 2).
+- Textes attendus ajoutés au registre : Code civil 1708 à 1762 ; Code de commerce L145-1 à L145-60 et R145-1 et suivants ; loi n° 86-1290, art. 57 A ; Code monétaire et financier L112-1 à L112-4 ; indices ILC et ILAT.
+- Registre : chaque texte manquant a un lien de recherche direct.
+- Gestion courante de ces biens : loyers, relances, quittances (« Bien loué »), dépenses et 2044 (location nue). Les règles du logement ne leur sont plus appliquées : pas de révision IRL, de décence, d'assurance habitation, d'échéances de la loi de 1989 (fin de période, congé, dépôt), ni de liste « Mise en location » ou de bail type. Une alerte discrète rappelle que révision, échéances, charges et congé attendent leurs textes.
+- État des lieux d'un bien qui n'est pas un logement : outil disponible pour décrire et photographier, sans référence au décret n° 2016-382.
+- Étapes ajoutées à l'écran : loyers et quittances, dépenses et 2044 (disponibles) ; TVA (CGI, art. 260 pour l'option des locaux professionnels, art. 261 D pour garages et terrains), textes attendus.
 
 ## Version 2.13.1 : logements classés F ou G, décence énergétique
 

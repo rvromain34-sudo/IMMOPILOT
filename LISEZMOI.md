@@ -61,8 +61,9 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
 
-## Correctif 2.8.4 : liste des dépenses
+## Version 2.8.4 : travaux faits soi-même
 
+- Interrupteur « Je fais les travaux moi-même » dans un chantier : seul le prix des matériaux payé aux fournisseurs se déduit (notice 2044), en ligne 224. La ligne 224 bis est exclue : elle exige des professionnels (notice 2044 ; BOI-RFPI-BASE-30-20, § 250). Le champ « Rénovation énergétique » est alors caché ; un ancien chantier coché des deux est compté en 224 avec l'explication.
 - Une dépense non payée sans date limite affiche « à payer » au lieu de « avant le — ».
 
 ## Version 2.8.3 : registre des textes officiels

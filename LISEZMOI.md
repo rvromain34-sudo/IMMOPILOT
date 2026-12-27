@@ -1,4 +1,4 @@
-# ImmoPilot 2.10.0 : version installable (PWA)
+# ImmoPilot 2.11.0 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,13 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.11.0 : du candidat retenu au bail (étape 3)
+
+- Candidatures, « Retenir et préparer le bail » : bail créé depuis l'annonce (vide ou meublé, loyer, charges, forfait, dépôt, encadrement) et le candidat (nom, e-mail), avec la date de prise d'effet et le jour de paiement ; la fiche du bail s'ouvre pour compléter. Alerte si un bail est encore en cours sur le bien. Refus pour un garage ou un local commercial (le décret n° 2015-587 ne vise que le logement).
+- Candidats non retenus : rappel de supprimer leur fiche et leurs pièces.
+- Annexes du bail listées d'après le décret n° 2015-587 (rubrique XI). La date d'un arrêté sur la notice d'information, citée sans texte fourni, est retirée ; la notice est ajoutée aux textes manquants.
+- Correctif : la première révision IRL d'un bail qui n'a pas commencé tombait le jour du début au lieu d'un an après.
 
 ## Version 2.10.0 : lecture des dossiers DossierFacile (étape 2)
 

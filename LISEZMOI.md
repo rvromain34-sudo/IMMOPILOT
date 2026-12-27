@@ -1,4 +1,4 @@
-# ImmoPilot 2.12.0 : version installable (PWA)
+# ImmoPilot 2.13.0 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,13 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.13.0 : mise en location (étape 5)
+
+- Écran « Mise en location » (Papiers de location, ou fiche du candidat retenu) : liste de contrôle avec la source de chaque point. Bail signé ; DPE (expiré signalé) ; plomb si construit avant 1949 ; autres diagnostics et état des risques ; notice d'information ; extrait du règlement de copropriété ; acte de caution ou contrat Visale ; dépôt de garantie reçu (plafond vérifié) ; attestation d'assurance remise avec les clés (art. 7, g) ; état des lieux d'entrée, inventaire du meublé, clés, compteurs ; suppression des candidats non retenus.
+- Points vérifiés par l'app quand la donnée existe ; les autres se cochent à la main.
+- Premier loyer attendu et rappels déjà prévus rappelés.
+- Nouveau champ du bail : « Dépôt de garantie reçu le ». Le bail créé depuis un candidat reprend sa garantie.
 
 ## Version 2.12.0 : état des lieux selon le décret n° 2016-382 (étape 4)
 

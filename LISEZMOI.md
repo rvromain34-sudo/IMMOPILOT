@@ -1,4 +1,4 @@
-# ImmoPilot 2.8.2 : version installable (PWA)
+# ImmoPilot 2.8.3 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,13 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.8.3 : registre des textes officiels
+
+- Plus › Réglages › Textes officiels : chaque texte qui fonde une règle de l'app, avec sa date de fourniture, la mention « en vigueur » lue sur le PDF, ce qu'il sert à calculer et le lien officiel. Textes manquants listés à part.
+- Bouton « Vérifié : rien n'a changé » (date mémorisée).
+- Échéances « Vérifier les textes officiels » chaque 1er février et 1er mai (catégorie Impôts, cloche et bandeau). Dates choisies par l'app, pas des dates de publication.
+- L'app ne lit pas les sites officiels : un texte modifié doit être redonné à Claude.
 
 ## Version 2.8.2 : textes clairs
 

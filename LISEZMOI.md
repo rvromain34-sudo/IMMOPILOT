@@ -1,4 +1,4 @@
-# ImmoPilot 2.10.0 : version installable (PWA)
+# ImmoPilot 2.12.0 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,21 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.12.0 : état des lieux selon le décret n° 2016-382 (étape 4)
+
+- Photos dans le PDF de l'état des lieux, deux par ligne sous chaque pièce ; réduites à l'import (1 600 px) pour limiter la place ; « 3 conseillées, davantage pour une grande pièce ».
+- Mentions du décret (art. 2) : type, date, logement, nom et domicile du bailleur, mandataire éventuel, compteurs, clés et moyens d'accès (détail et destination), état de chaque pièce, signatures ; à la sortie, nouvelle adresse du locataire et date de l'état des lieux d'entrée. L'éditeur signale ce qui manque, dont les pièces non décrites.
+- Meublé : inventaire et état détaillé du mobilier (loi de 1989, art. 25-5), repris de l'entrée à la sortie.
+- Rappels : remise à chaque partie à la signature (décret, art. 3) ; le locataire peut faire compléter l'état des lieux d'entrée pendant 10 jours, et les éléments de chauffage pendant le premier mois de chauffe (loi de 1989, art. 3-2).
+- Correctif : « État des lieux de entrée » devient « État des lieux d'entrée ».
+
+## Version 2.11.0 : du candidat retenu au bail (étape 3)
+
+- Candidatures, « Retenir et préparer le bail » : bail créé depuis l'annonce (vide ou meublé, loyer, charges, forfait, dépôt, encadrement) et le candidat (nom, e-mail), avec la date de prise d'effet et le jour de paiement ; la fiche du bail s'ouvre pour compléter. Alerte si un bail est encore en cours sur le bien. Refus pour un garage ou un local commercial (le décret n° 2015-587 ne vise que le logement).
+- Candidats non retenus : rappel de supprimer leur fiche et leurs pièces.
+- Annexes du bail listées d'après le décret n° 2015-587 (rubrique XI). Notice d'information : arrêté du 29 mai 2015 fourni (annexe en vigueur depuis le 18/10/2026, modifiée par l'arrêté du 9 octobre 2026) ; la référence déjà citée par l'app est confirmée.
+- Correctif : la première révision IRL d'un bail qui n'a pas commencé tombait le jour du début au lieu d'un an après.
 
 ## Version 2.10.0 : lecture des dossiers DossierFacile (étape 2)
 

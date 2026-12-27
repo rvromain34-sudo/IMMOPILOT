@@ -1,4 +1,4 @@
-# ImmoPilot 2.8.5 : version installable (PWA)
+# ImmoPilot 2.9.0 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,14 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.9.0 : annonce de location (étape 1 de la mise en location)
+
+- Candidatures, puis « Rédiger l'annonce » : texte prêt à copier, rempli depuis la fiche du bien et le dernier bail (loyer, charges, dépôt, meublé, commune, surface, DPE), avec un titre et une description proposés.
+- Contrôle des mentions obligatoires : arrêté du 21 avril 2022, art. 1 ; plafond du dépôt de garantie (loi de 1989, art. 22 et 25-6) ; classes énergie et climat et dépenses d'énergie avec l'année des prix (code de la construction, L126-33, R126-21 à R126-23) ; mention Géorisques (code de l'environnement, R125-23 et R125-25).
+- Signalé à vérifier : mention « Logement à consommation énergétique excessive » (R126-24 ; article L173-2 et arrêté non fournis) ; affichage en couleur des classes sur internet (R126-22).
+- Garage, local commercial : seules les règles DPE et risques sont vérifiées.
+- Registre des textes : loi de 1989, arrêté du 21 avril 2022, décrets 2015-587 et 2016-382, articles des deux codes ajoutés ; manquants : article L173-2 et son arrêté, décret 2015-1437.
 
 ## Version 2.8.5 : sauvegarde, justificatifs, attestation d'intérêts
 

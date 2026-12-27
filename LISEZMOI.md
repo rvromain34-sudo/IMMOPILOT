@@ -68,6 +68,9 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Garage loué avec le logement par le même bailleur : il suit le bail d'habitation (loi de 1989, art. 2).
 - Textes attendus ajoutés au registre : Code civil 1708 à 1762 ; Code de commerce L145-1 à L145-60 et R145-1 et suivants ; loi n° 86-1290, art. 57 A ; Code monétaire et financier L112-1 à L112-4 ; indices ILC et ILAT.
 - Registre : chaque texte manquant a un lien de recherche direct.
+- Gestion courante de ces biens : loyers, relances, quittances (« Bien loué »), dépenses et 2044 (location nue). Les règles du logement ne leur sont plus appliquées : pas de révision IRL, de décence, d'assurance habitation, d'échéances de la loi de 1989 (fin de période, congé, dépôt), ni de liste « Mise en location » ou de bail type. Une alerte discrète rappelle que révision, échéances, charges et congé attendent leurs textes.
+- État des lieux d'un bien qui n'est pas un logement : outil disponible pour décrire et photographier, sans référence au décret n° 2016-382.
+- Étapes ajoutées à l'écran : loyers et quittances, dépenses et 2044 (disponibles) ; TVA (CGI, art. 260 pour l'option des locaux professionnels, art. 261 D pour garages et terrains), textes attendus.
 
 ## Version 2.13.1 : logements classés F ou G, décence énergétique
 

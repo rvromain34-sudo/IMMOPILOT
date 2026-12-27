@@ -1,4 +1,4 @@
-# ImmoPilot 2.13.0 : version installable (PWA)
+# ImmoPilot 2.13.1 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,15 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.13.1 : logements classés F ou G, décence énergétique
+
+- Annonce d'un logement F ou G : « Logement à consommation énergétique excessive : classe F. » (ou « classe G. »), mot pour mot (code de la construction, R126-24 ; arrêté du 22 décembre 2021, art. 1).
+- Bail d'un logement F ou G : obligation d'être entre A et E à compter du 01/01/2028 (L173-2, I et III). À partir de cette date, la phrase indique que l'obligation n'est pas respectée.
+- Bail : rappel des critères de décence énergétique du bail type en vigueur (décret n° 2015-587) : F au minimum depuis 2025, E en 2028, D en 2034 en métropole.
+- Annonce d'un logement non décent à ce jour (G depuis 2025) : signalée comme à corriger. « Retenir et préparer le bail » demande confirmation si le logement n'est pas décent à la date d'effet.
+- Métropole ou outre-mer d'après le code postal de l'adresse du bien : 971 (sauf Saint-Barthélemy 97133 et Saint-Martin 97150), 972, 973, 974 et 976 suivent le calendrier outre-mer du bail type (G non décent en 2028, F en 2031). Autre territoire, ou adresse sans code postal : l'app le dit et ne conclut pas.
+- Registre : article L173-1-1 (classes A à G), arrêté du 22 décembre 2021, décret n° 2020-1609.
 
 ## Version 2.13.0 : mise en location (étape 5)
 

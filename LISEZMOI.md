@@ -68,8 +68,9 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Échéances « Vérifier les textes officiels » chaque 1er février et 1er mai (catégorie Impôts, cloche et bandeau). Dates choisies par l'app, pas des dates de publication.
 - L'app ne lit pas les sites officiels : un texte modifié doit être redonné à Claude.
 - Plafond de déficit : CGI art. 156, I-3° en vigueur au 27/12/2026 (fourni) : jusqu'à 21 400 € pour la rénovation énergétique, nouvelle classe A à D au plus tard le 31/12/2027 ; dépenses payées du 01/01/2026 au 31/12/2027 (annexe III, art. 41 DO, décret n° 2026-1062, fourni) ; 2023-2025 selon la notice 2044. Le BOFiP BOI-RFPI-BASE-30-20 du 16/09/2025, antérieur, donnait 2023-2025 : la loi en vigueur prime.
-- Notice 2044 (revenus 2025) fournie : ligne 225 gérée (charges récupérables non remboursées au départ du locataire : choix « Non remboursée » ; charges refacturables payées pendant que le logement était vide). Fonds de travaux : déduction au paiement des travaux, d'après la notice. Assurances : déduites au titre de l'année de leur échéance.
+- Notice 2044 (revenus 2025) fournie : ligne 225 gérée (charges récupérables non remboursées au départ du locataire : choix « Non remboursée » ; charges refacturables payées pendant que le logement était vide). Fonds de travaux : déduction au paiement des travaux, d'après la notice. Assurances : voir ci-dessous (BOI-RFPI-BASE-20-60).
 - BOFiP BOI-RFPI-BASE-20-70 fourni : confirme les lignes 229 et 230 et l'exclusion du fonds de travaux. Lecture d'un décompte de régularisation : rappel d'ajouter à la ligne 230 les éventuelles dépenses non déductibles (§ 70).
+- BOFiP BOI-RFPI-BASE-20-60 fourni : loyers impayés expressément déductibles (§ 40) ; prime déduite l'année de son paiement (§ 80), une échéance de l'année précédente payée en retard restant rattachée à cette année (notice) ; une dépense « Assurance » d'emprunt est écartée de la 223 et renvoyée au crédit, ligne 250 (§ 90). Registre complet : aucun texte manquant.
 
 ## Version 2.8.2 : textes clairs
 

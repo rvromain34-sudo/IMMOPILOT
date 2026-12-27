@@ -1,4 +1,4 @@
-# ImmoPilot 2.13.0 : version installable (PWA)
+# ImmoPilot 2.13.1 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,11 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.13.1 : logements classés F ou G (article L173-2)
+
+- Annonce et bail d'un logement classé F ou G : mention « Logement à consommation énergétique excessive : » (code de la construction, L173-2, III, et R126-24). Avant le 01/01/2028, elle annonce l'obligation d'être entre A et E ; à partir de cette date, elle indique que l'obligation n'est pas respectée.
+- Les termes exacts sont fixés par un arrêté que l'app n'a pas encore : la formulation reprend l'article L173-2, et un « à vérifier » le dit.
 
 ## Version 2.13.0 : mise en location (étape 5)
 

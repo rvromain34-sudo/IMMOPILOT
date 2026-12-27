@@ -1,4 +1,4 @@
-# ImmoPilot 2.7.9 : version installable (PWA)
+# ImmoPilot 2.8.0 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,15 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.8.0 : assurances PNO et loyers impayés
+
+- Fiche du bien, rubrique Assurances : interrupteurs « Assurance propriétaire non occupant (PNO) » et « Garantie loyers impayés (GLI) ». Si l'assurance existe : prime annuelle PNO, taux de la GLI (% du loyer charges comprises) et dates d'échéance. Une ancienne fiche avec une date d'échéance compte comme « Oui ».
+- Alertes : aucune prime saisie depuis 12 mois (avec la prime annuelle, ou une estimation de la GLI : taux × loyers encaissés sur 12 mois), date d'échéance manquante. Bouton « Ajouter la dépense » pré-rempli (catégorie Assurance, ligne 223), à vérifier avant d'enregistrer.
+- Avec une agence, la GLI est souvent retenue sur les comptes rendus : l'alerte demande de vérifier, sans proposer de saisie (pas de double compte).
+- Échéances : prime ou taux affichés à côté de la date.
+- Champ « Refacturable au locataire » affiché seulement quand il compte : dépenses Entretien ou Divers, chantiers Entretien.
+- Source : CGI, art. 31, I-1° a bis (primes d'assurance) ; ligne 223 de la notice 2044 des revenus 2025, à revérifier pour 2026.
 
 ## Correctif 2.7.9 : prochain rappel affiché
 

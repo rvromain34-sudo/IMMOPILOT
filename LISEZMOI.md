@@ -1,4 +1,4 @@
-# ImmoPilot 2.8.4 : version installable (PWA)
+# ImmoPilot 2.8.5 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,15 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.8.5 : sauvegarde, justificatifs, attestation d'intérêts
+
+- Sauvegarde : carte en haut de l'accueil si la dernière date de plus de 14 jours ou après 30 modifications (compteur remis à zéro à l'export). Mode d'emploi iPhone : « Enregistrer dans Fichiers » puis iCloud Drive.
+- Justificatifs 2044 (bouton dans Fiscalité) : pour chaque ligne, les pièces à garder et chaque montant compté, avec ✓ (document rattaché ou référence saisie) ou « Pièce manquante » et un bouton « Joindre ».
+- Attestation annuelle d'intérêts de la banque : lue dans Documents, crédit reconnu (référence, banque, ou crédit unique), intérêts de l'année proposés pour la ligne 250, à valider. Écart signalé avec l'assurance du crédit.
+- Facture sans main-d'œuvre : rappel de l'interrupteur « Je fais les travaux moi-même ».
+- Calendrier : les alertes déjà passées ne sont plus ajoutées.
+- Déjà présents, vérifiés : quittances et avis d'échéance en PDF ; remboursement anticipé du crédit (date, montant, durée ou mensualité réduite).
 
 ## Version 2.8.4 : travaux faits soi-même
 

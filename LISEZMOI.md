@@ -67,7 +67,7 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Bouton « Vérifié : rien n'a changé » (date mémorisée).
 - Échéances « Vérifier les textes officiels » chaque 1er février et 1er mai (catégorie Impôts, cloche et bandeau). Dates choisies par l'app, pas des dates de publication.
 - L'app ne lit pas les sites officiels : un texte modifié doit être redonné à Claude.
-- BOFiP BOI-RFPI-BASE-30-20 (16/09/2025) fourni : plafond de déficit de 21 400 € seulement pour la rénovation énergétique payée du 01/01/2023 au 31/12/2025 (devis à partir du 05/11/2022). L'app appliquait à tort 2026 et 2027 : corrigé. Pour 2026 : 10 700 €, sauf texte plus récent.
+- Plafond de déficit : CGI art. 156, I-3° en vigueur au 27/12/2026 (fourni) : jusqu'à 21 400 € pour la rénovation énergétique, nouvelle classe A à D au plus tard le 31/12/2027 ; conditions par décret (art. 41 DO, annexe III, à fournir). Le BOFiP BOI-RFPI-BASE-30-20 du 16/09/2025, antérieur, donnait 2023-2025 : la loi en vigueur prime.
 
 ## Version 2.8.2 : textes clairs
 

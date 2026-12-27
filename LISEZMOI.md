@@ -1,4 +1,4 @@
-# ImmoPilot 2.8.3 : version installable (PWA)
+# ImmoPilot 2.8.4 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,11 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.8.4 : travaux faits soi-même
+
+- Interrupteur « Je fais les travaux moi-même » dans un chantier : seul le prix des matériaux payé aux fournisseurs se déduit (notice 2044), en ligne 224. La ligne 224 bis est exclue : elle exige des professionnels (notice 2044 ; BOI-RFPI-BASE-30-20, § 250). Le champ « Rénovation énergétique » est alors caché ; un ancien chantier coché des deux est compté en 224 avec l'explication.
+- Une dépense non payée sans date limite affiche « à payer » au lieu de « avant le — ».
 
 ## Version 2.8.3 : registre des textes officiels
 

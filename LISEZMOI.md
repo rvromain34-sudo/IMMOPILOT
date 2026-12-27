@@ -65,7 +65,7 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 
 - Candidatures, « Retenir et préparer le bail » : bail créé depuis l'annonce (vide ou meublé, loyer, charges, forfait, dépôt, encadrement) et le candidat (nom, e-mail), avec la date de prise d'effet et le jour de paiement ; la fiche du bail s'ouvre pour compléter. Alerte si un bail est encore en cours sur le bien. Refus pour un garage ou un local commercial (le décret n° 2015-587 ne vise que le logement).
 - Candidats non retenus : rappel de supprimer leur fiche et leurs pièces.
-- Annexes du bail listées d'après le décret n° 2015-587 (rubrique XI). La date d'un arrêté sur la notice d'information, citée sans texte fourni, est retirée ; la notice est ajoutée aux textes manquants.
+- Annexes du bail listées d'après le décret n° 2015-587 (rubrique XI). Notice d'information : arrêté du 29 mai 2015 fourni (annexe en vigueur depuis le 18/10/2026, modifiée par l'arrêté du 9 octobre 2026) ; la référence déjà citée par l'app est confirmée.
 - Correctif : la première révision IRL d'un bail qui n'a pas commencé tombait le jour du début au lieu d'un an après.
 
 ## Version 2.10.0 : lecture des dossiers DossierFacile (étape 2)

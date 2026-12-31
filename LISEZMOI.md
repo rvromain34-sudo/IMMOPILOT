@@ -1,4 +1,4 @@
-# ImmoPilot 2.15.3 : version installable (PWA)
+# ImmoPilot 2.16.0 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,14 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.16.0 : clôture de l’année
+
+- Rappel au 1er janvier : une alerte « Clôturer l’année 2026 : n étapes sur 7 faites » (de janvier à juin, jusqu’à la clôture) et une échéance chaque 1er janvier, ajoutable au Calendrier.
+- Clôture pas à pas (Plus > Clôture de l’année), avec barre d’avancement : loyers, factures payées, travaux classés, papiers réunis, régularisation des charges, dossier de l’année, sauvegarde. Chaque étape est vérifiée par l’app.
+- Dossier de l’année : un fichier ZIP avec le bilan PDF, le détail des lignes 2044 (tableau CSV, bien par bien) et les justificatifs rattachés aux montants, rangés par bien. Les pièces des candidats n’y sont jamais mises.
+- Verrou : une année clôturée protège ses loyers, dépenses, travaux et régularisations. Pour modifier, l’app propose de rouvrir l’année. Une restauration de sauvegarde n’est pas bloquée.
+- Bilan PDF : nouvelle section « À compléter avant la 2044 » (loyers manquants, factures à payer, travaux à classer, régularisation, papiers à réclamer, montants comptés sans pièce jointe). L’app ne signale que ce qu’elle connaît.
 
 ## Version 2.15.3 : alertes de paiement plus claires
 

@@ -1,4 +1,4 @@
-# ImmoPilot 2.15.0 : version installable (PWA)
+# ImmoPilot 2.15.1 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,11 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.15.1 : échéances créées à la main
+
+- Échéances : bouton « Ajouter une échéance » (intitulé, date, répétition une fois, chaque mois ou chaque année, catégorie, bien, note). Cloche allumée à la création. Bouton « Modifier » sur chaque échéance créée, avec suppression.
+- Ajout au Calendrier : une échéance répétée l'est aussi dans le Calendrier de l'iPhone, avec ses alarmes.
 
 ## Version 2.15.0 : aide au choix du régime, rappels mieux expliqués
 

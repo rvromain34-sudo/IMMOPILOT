@@ -1,4 +1,4 @@
-# ImmoPilot 2.16.4 : version installable (PWA)
+# ImmoPilot 2.16.5 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,20 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.16.5 : rappel des quittances
+
+- Bail : nouvelle date « Le locataire demande ses quittances depuis le ». La loi oblige à remettre la quittance au locataire qui la demande (article 21 de la loi du 6 juillet 1989).
+- Le bouton « Quittance » note la date d’envoi sur le loyer. La ligne du loyer affiche la bulle verte « Quittance envoyée ».
+- Alerte à faire : loyer encaissé depuis 3 jours au moins, sans quittance, pour un bail avec demande. Une alerte par locataire, mois regroupés. Boutons « Envoyer » (« Envoyer octobre » si plusieurs mois) et « Marquer envoyée » (si elle est partie autrement). Une fois notée, l’alerte disparaît et le loyer affiche « Quittance envoyée » en vert.
+- Pas d'alerte pour un bien géré par une agence : c'est elle qui envoie les quittances.
+- Fiche d'un loyer : quittance envoyée ou non, avec les deux boutons.
+- Clôture de l'année : l'étape Loyers compte les quittances demandées encore à envoyer.
+- Code couleur commun à toute l'app : orange = pas fait (à payer, à envoyer, à compléter) ; bleu = action proposée (boutons, Appeler, Écrire) ; vert = fait (Payé, Reçu, Quittance envoyée).
+- Liste des loyers : bulles « Reçu », « Quittance envoyée » (vert) ou « Quittance à envoyer » (orange). Accueil : « Quittance envoyée » en vert remplace le bouton.
+- Tuiles « 1 à payer » et « À compléter » en orange. Catégories d'échéances (hors Paiement) et classements fiscaux des travaux en gris : ce sont des informations, pas des états.
+- Contacts : « Appeler » et « Écrire » deviennent des icônes rondes (téléphone, enveloppe), comme dans Contacts sur iPhone.
+- Loyers : un mois sans loyer garde la même mise en page que les autres (mois, « — », bien) avec une bulle : « En attente » (gris, mois en cours avant le jour de paiement), « En retard » (orange, après le jour de paiement) ou « Compte rendu attendu » (orange, bien géré par une agence).
 
 ## Version 2.16.4 : montants cohérents et corrections
 

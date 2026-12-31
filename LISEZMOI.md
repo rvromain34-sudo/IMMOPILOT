@@ -1,4 +1,4 @@
-# ImmoPilot 2.15.1 : version installable (PWA)
+# ImmoPilot 2.15.2 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,13 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.15.2 : paiement en un geste, contacts des artisans
+
+- Travaux et dépenses : la bulle orange « À payer » se touche directement. Elle ouvre la confirmation du paiement (date payée), puis passe en « Payé ».
+- Fiche d'un travail ou d'une dépense à payer sans date limite : le bouton « ✓ Payé » apparaît aussi (avant, seulement avec une date limite).
+- Contacts, artisans : si le devis ou la facture est rangé dans Documents, toucher l'artisan relit ce PDF sur l'appareil (rien n'est envoyé). Téléphone, courriel, adresse, site, SIRET et interlocuteur sont préremplis dans la fiche contact, avec la source. À vérifier avant d'enregistrer.
+- Contacts : les faux artisans disparaissent (« Charges », appels de fonds de copropriété, régularisations de charges).
 
 ## Version 2.15.1 : échéances créées à la main
 

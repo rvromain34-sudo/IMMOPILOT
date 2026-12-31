@@ -1,4 +1,4 @@
-# ImmoPilot 2.16.7 : version installable (PWA)
+# ImmoPilot 2.16.8 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,14 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.16.8 : prévisionnel complet, choix de l'année, rond à cocher dans les alertes
+
+- Prévisionnel : les travaux non réglés sont comptés. Reste à payer = montant facturé (sinon devis) moins ce qui est déjà réglé, au mois de la date « À payer avant le ». Date dépassée : mois en cours.
+- Travaux non réglés sans date : affichés à part (« Travaux à payer, sans date »), bulle orange « Non compté », bouton « Ajouter une date ». Un devis seul sans date n'est pas compté : rien ne dit qu'il est accepté.
+- Honoraires d'agence : estimés avec le taux du mandat appliqué au loyer hors charges, seulement si aucune dépense « Gestion » n'est déjà prévue ou payée le même mois de l'an dernier pour ce bien (pas de double compte). Copropriété, taxe foncière, assurance, entretien : dépenses « Prévue » ou, à défaut, payées le même mois de la dernière année écoulée.
+- Alertes : « C'est fait » devient un rond à cocher à gauche de l'alerte, comme Rappels sur iPhone. Touché, il devient vert avec une coche, puis l'alerte disparaît.
+- Période au choix : 12 prochains mois, ou une année (mois restants pour l'année en cours). Dépenses habituelles : même mois de la dernière année écoulée. Loyers au montant actuel, sans révision. Impôt et prélèvements sociaux non compris.
 
 ## Version 2.16.7 : cohérence du design, prévisionnel en graphique, clôture précise
 

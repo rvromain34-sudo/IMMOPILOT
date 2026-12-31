@@ -1,4 +1,4 @@
-# ImmoPilot 2.16.6 : version installable (PWA)
+# ImmoPilot 2.16.7 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,19 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.16.7 : cohérence du design, prévisionnel en graphique, clôture précise
+
+- Biens : la ligne rouge « 7 alertes » est remplacée par une pastille rouge à côté du nom, comme sur iPhone. Elle compte les points à faire (même nombre que « À faire » dans la fiche du bien), sans les simples informations.
+- Échéances : le texte orange du rappel (sur deux lignes) est retiré. La cloche allumée suffit, comme sur iPhone : orange = rappel activé. Quand un rappel tombe, il apparaît en haut de l'écran avec « Vu ».
+- Finances et Travaux : chaque groupe (Copropriété, Taxe foncière, Assurances, Agence…) est une carte, comme les chapitres de Location. Elle se replie en touchant son titre et reste repliée pendant la session.
+- Fiscalité, « Micro-foncier ou réel ? » : une ligne par montant (loyers bruts, micro-foncier, réel, déficit), une bulle pour le régime le plus favorable, les conditions dans « En savoir plus ».
+- Textes longs justifiés dans toute l'app (paragraphes, explications, détails repliés). Pas de coupure de mot dans les boutons.
+- Prévisionnel : entrées, sorties et solde sur 12 mois en haut ; graphique (barres vertes ou rouges pour chaque mois, courbe bleue du cumul) ; puis une carte par mois. Le mode de calcul est dans « Comment c'est calculé ».
+- Textes officiels : bulle verte « Vérifié le … » quand la vérification est faite depuis le dernier contrôle prévu (01/02 ou 01/05), orange « Pas encore fourni », bouton bleu « Vérifié : rien n'a changé » sinon.
+- Sauvegarde : « Exporter mes données » en pleine largeur ; « Choisir le fichier de sauvegarde » en bulle, sans texte anglais du navigateur. Même chose pour « Ajouter des photos ».
+- Clôture de l'année : chaque bouton mène à l'endroit précis. Régularisation des charges : ouvre la régularisation du bail concerné. Factures : ouvre la facture. Travaux : ouvre le classement du chantier. Loyers : « Voir les loyers » ou « Voir les quittances ».
+- Petites corrections : échéance du bail sur une ligne dans la fiche du bien, nom du bien sur la ligne de détail (crédits, papiers à réclamer), bulle « Afficher les lignes 2044 » au format commun, « Ajouter un candidat » en pleine largeur, phrase orange de la notice 2044 sur sa propre ligne.
 
 ## Version 2.16.6 : finitions de design
 

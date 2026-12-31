@@ -1,4 +1,4 @@
-# ImmoPilot 2.16.2 : version installable (PWA)
+# ImmoPilot 2.16.3 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,12 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.16.3 : filtre dans l’Historique
+
+- Le filtre est un menu dès 2 biens : « Bien : Tous les biens », qui ouvre la liste de choix de l’iPhone. La rangée de boutons est retirée.
+- L’Historique a lui aussi le filtre par bien. Les totaux de chaque mois sont recalculés pour le bien choisi.
+- En mode « Tous les biens », le nom du bien est sur la ligne de date de chaque événement (loyers, dépenses, travaux, factures, baux, syndic, gestionnaire).
 
 ## Version 2.16.2 : filtre par bien
 

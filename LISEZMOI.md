@@ -1,4 +1,4 @@
-# ImmoPilot 2.15.0 : version installable (PWA)
+# ImmoPilot 2.15.1 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,25 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.15.1 : échéances créées à la main
+
+- Échéances : bouton « Ajouter une échéance » (intitulé, date, répétition une fois, chaque mois ou chaque année, catégorie, bien, note). Cloche allumée à la création. Bouton « Modifier » sur chaque échéance créée, avec suppression.
+- Ajout au Calendrier : une échéance répétée l'est aussi dans le Calendrier de l'iPhone, avec ses alarmes.
+- Lisibilité : une information par ligne dans les échéances et le bloc « À voir » (motif, date, bien, note, rappel). Finances et Travaux : la ligne de la 2044 (ou « Pas dans la 2044… ») passe sous la date. Mise en location : dépassement du dépôt sur sa propre ligne. Fiscalité : avertissement de notice sur sa propre ligne.
+- Un bouton principal seul sur sa ligne prend toute la largeur, texte centré (Ajouter une échéance, Copier le texte, Mise en location).
+- Correctif : « 10 manquant » devient « 10 manquants ».
+- Listes Finances, Travaux, Location : le titre tient sur une ligne avec le montant à droite ; en dessous le bien et la date ; puis l'état en bulle (Payé en vert ; À payer, À payer · date, Reste en orange), comme « Classer ».
+- Lignes de la 2044 masquées par défaut dans les listes ; bouton « Afficher les lignes 2044 » en haut de Finances et Travaux. « Ne compte pas dans la 2044 » reste toujours visible et la ligne est atténuée. La raison complète est dans la fiche de la dépense (« Déclaration 2044 »).
+- Intitulés de rubrique raccourcis (Agence, Copropriété, Fonds de travaux) et sur une seule ligne.
+- Montants ronds sans « ,00 » (1 000 €) ; les centimes restent sinon (297,70 €). Loyer d'un bail : « 700 € /mois ».
+- Contacts : locataires (anciens à part), syndic, gestionnaire et artisans des travaux apparaissent tout seuls depuis les fiches. Boutons Appeler et Écrire quand un numéro ou un courriel est connu. Un artisan sans fiche : le toucher ouvre une fiche contact déjà remplie.
+- « À faire » lisible sans toucher : sur l'accueil et dans la fiche du bien, les 3 premières actions s'affichent, une par ligne, avec une pastille rouge ou orange. Dans le bien, le bloc est en haut, juste sous le résumé.
+- Alertes allégées : un titre court, une phrase utile, le détail derrière « En savoir plus ». Les loyers impayés d'un même locataire sont regroupés en une seule carte (« 11 loyers impayés », total, mois les plus anciens), avec la lettre de relance mois par mois. Mois écrits en toutes lettres.
+- Boutons d'alerte plus discrets ; « C'est fait » et « Payé » en vert avec une coche.
+- Bloc IRL réduit à une ligne (dernier indice) ; les explications sont repliées.
+- Tuiles du bien : quand il reste quelque chose à faire, la ligne grise devient orange (« 10 manquants », « 1 à classer ») ; sinon le montant s’affiche.
+- Outil d'analyse du design (outils/audit-design.js) : phrase colorée collée au milieu d'une ligne, bouton principal trop étroit. À lancer après chaque modification de design ; résultat attendu : TOTAL 0.
 
 ## Version 2.15.0 : aide au choix du régime, rappels mieux expliqués
 

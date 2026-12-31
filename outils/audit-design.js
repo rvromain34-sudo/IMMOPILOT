@@ -19,6 +19,7 @@ for(const [n,js] of [...tabs.map(t=>[t,`tab=${JSON.stringify(t)};sel=null;render
    const r1=e.getBoundingClientRect();out.push({ctx:par.innerText.replace(/\s+/g,' ').slice(0,110),col:e.innerText.replace(/\s+/g,' ').slice(0,60),cl:e.className||e.tagName})});
   // bouton principal seul
   document.querySelectorAll('#app p>button:only-child:not(.s):not(.big), #app p>button:not(.s):not(.big)').forEach(bt=>{const p=bt.parentElement;if(p.innerText.trim()!==bt.innerText.trim())return;const w=bt.getBoundingClientRect().width,pw=p.getBoundingClientRect().width;if(w<pw*0.9)out.push({btn:bt.innerText.trim().slice(0,60),w:Math.round(w),pw:Math.round(pw)})});
+  document.querySelectorAll('#app .grh>span').forEach(e=>{if(e.scrollWidth>e.clientWidth+1||e.scrollHeight>e.clientHeight+2)out.push({btn:'COUPÉ '+e.textContent.trim().slice(0,70),w:0,pw:0})});
   return out});
  for(const x of r){const k=n+' | '+(x.btn?'BOUTON '+x.btn:x.col+' ⟵ '+x.ctx);if(!found.has(k))found.set(k,x)}}
 await ctx.close()}

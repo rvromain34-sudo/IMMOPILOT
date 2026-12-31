@@ -1,4 +1,4 @@
-# ImmoPilot 2.14.0 : version installable (PWA)
+# ImmoPilot 2.15.0 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,11 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.15.0 : aide au choix du régime, rappels mieux expliqués
+
+- Écran « Quel régime ? » (Plus, Déclarer, et depuis Fiscalité) : compare location nue au micro-foncier, nue au réel, meublé au micro-BIC et meublé au réel. Montants préremplis (loyers, charges, intérêts, déficits antérieurs, amortissement indicatif), modifiables pour simuler des travaux ou une autre année. Impôt estimé au taux marginal ; conditions de chaque option (plafond de 15 000 €, engagement de 3 ans, déficit et location jusqu'au 31/12 de l'année + 3, bail meublé, SIRET, CFE, réintégration des amortissements). Le meilleur choix en restant en location nue est toujours indiqué.
+- Rappels : l'accueil dit pourquoi la pastille n'apparaît pas (app non installée, autorisation non donnée ou refusée) et propose de l'activer. Une app web sans serveur ne peut pas envoyer de notification app fermée : l'app renvoie vers « Ajouter au Calendrier », dont les alarmes préviennent même app fermée. La pastille est aussi mise à jour quand on quitte l'app.
 
 ## Version 2.14.0 : autres locations, prêtes à recevoir leurs textes
 

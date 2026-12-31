@@ -67,6 +67,7 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Fiche d'un travail ou d'une dépense à payer sans date limite : le bouton « ✓ Payé » apparaît aussi (avant, seulement avec une date limite).
 - Contacts, artisans : si le devis ou la facture est rangé dans Documents, toucher l'artisan relit ce PDF sur l'appareil (rien n'est envoyé). Téléphone, courriel, adresse, site, SIRET et interlocuteur sont préremplis dans la fiche contact, avec la source. À vérifier avant d'enregistrer.
 - Contacts : les faux artisans disparaissent (« Charges », appels de fonds de copropriété, régularisations de charges).
+- Alertes : une facture reçue mais non réglée, sans date limite, apparaît maintenant dans « À prévoir » (« 1 505 € à payer, sans date limite »), avec le bouton « ✓ Payé ». Avant, seules les factures avec une date limite créaient une alerte.
 
 ## Version 2.15.1 : échéances créées à la main
 

@@ -77,7 +77,7 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Alertes allégées : un titre court, une phrase utile, le détail derrière « En savoir plus ». Les loyers impayés d'un même locataire sont regroupés en une seule carte (« 11 loyers impayés », total, mois les plus anciens), avec la lettre de relance mois par mois. Mois écrits en toutes lettres.
 - Boutons d'alerte plus discrets ; « C'est fait » et « Payé » en vert avec une coche.
 - Bloc IRL réduit à une ligne (dernier indice) ; les explications sont repliées.
-- Tuiles du bien : le compteur orange (manquants, à classer) passe dans une bulle sous le montant.
+- Tuiles du bien : quand il reste quelque chose à faire, la ligne grise devient orange (« 10 manquants », « 1 à classer ») ; sinon le montant s’affiche.
 - Outil d'analyse du design (outils/audit-design.js) : phrase colorée collée au milieu d'une ligne, bouton principal trop étroit. À lancer après chaque modification de design ; résultat attendu : TOTAL 0.
 
 ## Version 2.15.0 : aide au choix du régime, rappels mieux expliqués

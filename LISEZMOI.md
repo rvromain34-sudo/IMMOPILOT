@@ -1,4 +1,4 @@
-# ImmoPilot 2.15.2 : version installable (PWA)
+# ImmoPilot 2.15.3 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,17 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.15.3 : alertes de paiement plus claires
+
+- Une facture de travaux à payer s'affiche « Payer la facture peinture » : premier mot du libellé en titre, puis « 1 505 € à Thierry Loustaunau, sans date limite ». Le reste du libellé (« chambre, arrière… ») est dans « En savoir plus ».
+- « À faire » sur l'accueil et dans la fiche du bien : toucher une ligne ouvre la page Alertes directement sur cette alerte, entourée en bleu un instant.
+- Finances, rubrique Agence : la ligne s’appelle « Honoraires de gestion » (la date est déjà dessous, le mois n’est plus répété).
+- Documents : un devis ou une facture rattaché à des travaux est rangé dans « Travaux et factures », sauf si vous avez choisi le thème vous-même.
+- Paiement à faire : bulle orange « À payer » et bouton bleu « J’ai payé ». Le vert avec la coche est réservé à ce qui est payé.
+- Historique : une facture ou un devis non réglé apparaît à la date du document (« Facture peinture · Thierry Loustaunau », 1 505 €, bulle « À payer »). Il ne compte pas dans le solde du mois.
+- Candidatures, pièces interdites : une phrase, puis deux listes repliables (exemples de pièces interdites, bon à savoir). Texte justifié.
+- Travaux : rubriques à intitulé court (« Entretien, réparations », « Améliorations », « Rénovation énergétique », « Copropriété »). Le numéro de ligne (rubrique et bulle « 224 ») n’apparaît qu’avec « Afficher les lignes 2044 ».
 
 ## Version 2.15.2 : paiement en un geste, contacts des artisans
 

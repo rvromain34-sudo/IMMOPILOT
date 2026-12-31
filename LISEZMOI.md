@@ -1,4 +1,4 @@
-# ImmoPilot 2.16.8 : version installable (PWA)
+# ImmoPilot 2.16.9 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,15 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.16.9 : vérification globale, accueil allégé
+
+- Accueil : un loyer reçu n'apparaît plus dans la liste (la tuile Loyers le compte déjà). Exception : quittance demandée par le locataire et pas encore envoyée. Le bouton « Quittance » reste dans la fiche du loyer.
+- Justification : seuls les textes d'au moins 3 lignes sont justifiés. Les phrases courtes restent alignées à gauche (plus de grands blancs). Contrôle automatique sur tous les écrans.
+- Historique : « Travaux » passe sur la ligne de détail ; le titre garde la nature des travaux.
+- Nombre d'alertes identique partout : accueil (« À faire »), menu Plus, pastille de chaque bien, écran Alertes. Les loyers impayés d'un même locataire comptent pour un point, et les simples informations ne sont pas comptées.
+- « À faire » (accueil et fiche du bien) : chaque point a un titre qui dit l'action (« Révision IRL possible depuis le 01/09/2026 », « Loyer impayé de Mme Martin ») et une ligne grise avec le bien, le locataire et le détail. Plus de titre réduit à « DPE » seul ou à un nom de locataire.
+- Fiscalité : la phrase orange sur la notice 2044 a la même taille que le texte autour.
 
 ## Version 2.16.8 : prévisionnel complet, choix de l'année, rond à cocher dans les alertes
 

@@ -1,4 +1,4 @@
-# ImmoPilot 2.16.1 : version installable (PWA)
+# ImmoPilot 2.16.2 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,14 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.16.2 : filtre par bien
+
+- Avec 2 ou 3 biens, une rangée de boutons sous le titre : « Tous les biens », puis un bouton par bien. À partir de 4 biens, un seul bouton « Bien : … » qui ouvre la liste de choix de l’iPhone (biens triés par nom). Écrans : Location, Finances, Travaux, Crédits, Contacts, Alertes, Échéances, Documents.
+- Le bien choisi reste choisi d’un écran à l’autre. Le filtre revient à « Tous les biens » à chaque ouverture de l’app.
+- En mode « Tous les biens », chaque ligne indique son bien, sur la ligne de détail (le titre reste sur une ligne).
+- Alertes et Échéances filtrées gardent les éléments communs à tous les biens (sauvegarde, déclaration, clôture).
+- Avec un seul bien, ou dans la fiche d’un bien, la rangée n’apparaît pas.
 
 ## Version 2.16.1 : bilan PDF redessiné
 

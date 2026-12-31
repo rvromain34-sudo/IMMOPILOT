@@ -1,4 +1,4 @@
-# ImmoPilot 2.16.5 : version installable (PWA)
+# ImmoPilot 2.16.6 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,15 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.16.6 : finitions de design
+
+- Un seul format de bulle pour toute l'app, état ou action : même hauteur (30 px), même texte, mêmes marges, compteurs des titres compris. Seule la couleur change : orange = pas fait, vert = fait, gris = information, rouge = problème, bleu = action proposée. Les boutons « C'est fait » passent du vert au bleu : ce sont des actions.
+- Fiscalité : titres des biens sur une ligne (le nom du bien seul, le résultat dans la bulle) ; « + » rond en haut à droite pour ajouter un document ; bouton « Clôturer l'année » ; acompte de prélèvement en une phrase, le détail se replie.
+- Échéances : titre court sur une ligne, la suite en dessous ; catégorie en bulle sous le texte, cloche sur la même ligne à droite (le titre a toute la largeur).
+- Fiscalité : « Recopier ma déclaration », seul bouton principal, prend toute la largeur.
+- Accueil : le bouton « Avis » devient une icône ronde, le bien et le loyer ne sont plus coupés.
+- Alertes : une seule alerte DPE quand la date et la classe manquent toutes les deux.
 
 ## Version 2.16.5 : rappel des quittances
 

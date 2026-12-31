@@ -1,4 +1,4 @@
-# ImmoPilot 2.16.3 : version installable (PWA)
+# ImmoPilot 2.16.4 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,14 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.16.4 : montants cohérents et corrections
+
+- Bilan de l'année : chaque montant compte à sa date d'encaissement ou de paiement, comme la 2044 et le cash-flow. Avant, un loyer de décembre reçu en janvier était compté dans l'année du mois de loyer.
+- Bilan : la régularisation de charges reçue du locataire apparaît dans les recettes. « Loyers encaissés » devient « Recettes encaissées ».
+- Écran Loyers : l'en-tête dit « Loyers de l'année reçus » (il additionne les mois de loyer de l'année).
+- Alertes : un locataire « M. Dupont » donnait un titre réduit à « M. ». Corrigé.
+- Saisie : un paiement daté après aujourd'hui demande une confirmation. Il ne compte que l'année où il a lieu.
 
 ## Version 2.16.3 : filtre dans l’Historique
 

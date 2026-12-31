@@ -1,4 +1,4 @@
-# ImmoPilot 2.16.0 : version installable (PWA)
+# ImmoPilot 2.16.1 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,13 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.16.1 : bilan PDF redessiné
+
+- Bandeau de titre, chiffres clés (loyers, dépenses et travaux, crédit, cash-flow), graphique mois par mois.
+- Tableaux propres : en-tête bleu, lignes alternées, montants alignés à droite, totaux mis en valeur, négatifs en rouge.
+- Ordre : le bilan général (synthèse par bien, déclaration, à compléter), puis une page par bien (recettes et sorties avec sous-totaux, ce qui manque pour ce bien).
+- Un titre n’est jamais laissé seul en bas de page ; un tableau qui tient sur une page n’est pas coupé. Pied de page numéroté.
 
 ## Version 2.16.0 : clôture de l’année
 

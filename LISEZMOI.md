@@ -65,6 +65,10 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 
 - Échéances : bouton « Ajouter une échéance » (intitulé, date, répétition une fois, chaque mois ou chaque année, catégorie, bien, note). Cloche allumée à la création. Bouton « Modifier » sur chaque échéance créée, avec suppression.
 - Ajout au Calendrier : une échéance répétée l'est aussi dans le Calendrier de l'iPhone, avec ses alarmes.
+- Lisibilité : une information par ligne dans les échéances et le bloc « À voir » (motif, date, bien, note, rappel). Finances et Travaux : la ligne de la 2044 (ou « Pas dans la 2044… ») passe sous la date. Mise en location : dépassement du dépôt sur sa propre ligne. Fiscalité : avertissement de notice sur sa propre ligne.
+- Un bouton principal seul sur sa ligne prend toute la largeur, texte centré (Ajouter une échéance, Copier le texte, Mise en location).
+- Correctif : « 10 manquant » devient « 10 manquants ».
+- Outil d'analyse du design (outils/audit-design.js) : phrase colorée collée au milieu d'une ligne, bouton principal trop étroit. À lancer après chaque modification de design ; résultat attendu : TOTAL 0.
 
 ## Version 2.15.0 : aide au choix du régime, rappels mieux expliqués
 

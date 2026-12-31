@@ -63,6 +63,7 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 
 ## Version 2.16.3 : filtre dans l’Historique
 
+- Le filtre est un menu dès 2 biens : « Bien : Tous les biens », qui ouvre la liste de choix de l’iPhone. La rangée de boutons est retirée.
 - L’Historique a lui aussi le filtre par bien. Les totaux de chaque mois sont recalculés pour le bien choisi.
 - En mode « Tous les biens », le nom du bien est sur la ligne de date de chaque événement (loyers, dépenses, travaux, factures, baux, syndic, gestionnaire).
 

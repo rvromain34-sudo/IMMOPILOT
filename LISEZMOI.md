@@ -1,4 +1,4 @@
-# ImmoPilot 2.16.9 : version installable (PWA)
+# ImmoPilot 2.16.10 : version installable (PWA)
 
 ImmoPilot s'installe sur iPhone, iPad et Mac depuis une page GitHub Pages, sans Xcode ni compte développeur Apple. Une fois installée, l'application fonctionne aussi hors connexion. Vos données restent sur l'appareil.
 
@@ -60,6 +60,19 @@ Remplacez les fichiers dans le dépôt. Changez aussi le numéro `VERSION` au d�
 - Clôturer l’année : la liste des papiers à réunir (syndic, agence, banque, taxe foncière), un message prêt à copier pour les demander (rien n’est envoyé par l’app), le bilan annuel en PDF.
 - Fiscalité : conseil sur la modulation de l’acompte de prélèvement à la source quand un déficit est prévu (pénalité si l’estimation est inférieure de plus de 10 % au réel).
 - Sauvegarde en un geste depuis l’alerte « Sauvegarder maintenant ».
+
+## Version 2.16.10 : clôture de l'année plus claire
+
+- Alertes : la carte « Clôturer l'année » s'ouvre d'un toucher. Le bouton « Ouvrir » est supprimé.
+- Clôture : une étape avec une seule action a une icône ronde à droite (télécharger pour la sauvegarde, exporter pour le dossier de l'année, flèche pour ouvrir).
+- Clôture : quand une étape a plusieurs éléments (travaux, papiers, régularisations), chacun a sa ligne : nom à gauche, bulle identique à droite.
+- Papiers à réclamer : la liste est dans l'étape « Papiers », avec des titres courts (« Relevé de charges 2026 »). La liste séparée du bas est supprimée.
+- Formulaires : « Enregistrer » en haut devient une icône disquette ronde, sur tous les formulaires (bien, bail, dépense, travaux, contact…).
+- Finances : début janvier, tant que l'année en cours est vide, l'écran s'ouvre sur l'année précédente. L'année choisie dans la liste reste prioritaire.
+- Justificatifs : les formulaires de dépense et de travaux permettent de choisir un document rangé dans Documents. Un document rangé qui porte le montant exact d'une dépense du même bien y est rattaché tout seul, s'il est le seul dans ce cas. Si plusieurs documents correspondent, l'app ne choisit pas. Un justificatif retiré à la main n'est jamais rattaché de nouveau.
+- Bilan : « Pièce manquante » devient « Justificatif non rattaché », avec la marche à suivre.
+- Clôture : les actions de chaque ligne sont des icônes rondes (enveloppe pour préparer le message, loupe pour « Où le trouver », flèche pour ouvrir).
+- Régularisation des charges : explication « Comment ça marche », dates du bail affichées, prorata calculé d'après ces dates. Un bail terminé dans l'année est signalé « bail terminé le … ».
 
 ## Version 2.16.9 : vérification globale, accueil allégé
 
